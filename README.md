@@ -1,6 +1,6 @@
-# Ontology-Guided World-Model Maintenance
+# Ontology-guided causal validation for runtime semantic memory maintenance under dynamic evidence
 
-Companion repository for the paper "Ontology-guided validation of causal explanations for world-model maintenance in service robots".
+Companion repository for the paper "Ontology-guided causal validation for runtime semantic memory maintenance under dynamic evidence".
 
 ## Repository Structure
 
