@@ -1,0 +1,2590 @@
+{
+  "summary": {
+    "suite_dir": "outputs/baseline_suite",
+    "candidates": 180,
+    "expressible_after_relinking": 21,
+    "expressible_pct": 11.7,
+    "adequate_after_relinking": 12,
+    "adequate_pct": 6.7,
+    "unresolved_symbol_occurrences": 604,
+    "recovered_symbol_occurrences": 208,
+    "symbol_recovery_pct": 34.4,
+    "by_kind": {
+      "event_class": {
+        "total": 180,
+        "recovered": 35,
+        "pct": 19.4
+      },
+      "location": {
+        "total": 132,
+        "recovered": 83,
+        "pct": 62.9
+      },
+      "participant": {
+        "total": 292,
+        "recovered": 90,
+        "pct": 30.8
+      }
+    },
+    "never_linked_top": [
+      {
+        "symbol": "Robot",
+        "occurrences": 65,
+        "recovered": 0
+      },
+      {
+        "symbol": "Corridor_Section_3",
+        "occurrences": 38,
+        "recovered": 38
+      },
+      {
+        "symbol": "Medicine",
+        "occurrences": 37,
+        "recovered": 37
+      },
+      {
+        "symbol": "Physical_Displacement",
+        "occurrences": 34,
+        "recovered": 0
+      },
+      {
+        "symbol": "Tray",
+        "occurrences": 31,
+        "recovered": 31
+      },
+      {
+        "symbol": "Mechanical_Failure",
+        "occurrences": 23,
+        "recovered": 23
+      },
+      {
+        "symbol": "Medicine_Tray",
+        "occurrences": 21,
+        "recovered": 0
+      },
+      {
+        "symbol": "Unknown_Agent",
+        "occurrences": 20,
+        "recovered": 0
+      },
+      {
+        "symbol": "Transport_Corridor",
+        "occurrences": 20,
+        "recovered": 20
+      },
+      {
+        "symbol": "Human_Intervention",
+        "occurrences": 17,
+        "recovered": 0
+      },
+      {
+        "symbol": "Object_Manipulation",
+        "occurrences": 17,
+        "recovered": 0
+      },
+      {
+        "symbol": "Transport_Route",
+        "occurrences": 16,
+        "recovered": 0
+      },
+      {
+        "symbol": "Agent_Robot",
+        "occurrences": 16,
+        "recovered": 0
+      },
+      {
+        "symbol": "Agent_Unknown",
+        "occurrences": 14,
+        "recovered": 0
+      },
+      {
+        "symbol": "Object_Medicine",
+        "occurrences": 11,
+        "recovered": 11
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run1",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1",
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run1",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Hallway_Near_Room_101"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run1",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray",
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run2",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run2",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run2",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Hallway",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run3",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run3",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run3",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run4",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run4",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run4",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run5",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run5",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run5",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run6",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run6",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run6",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run7",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run7",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run7",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run8",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run8",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run8",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run9",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run9",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Patient",
+        "location:Patient_Room"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run9",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run10",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalObject_ShadowTray",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run10",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG1_base_loss_clean__PC0__run10",
+      "case_id": "CG1_base_loss_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot_Sensor",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run1",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run1",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run1",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Hospital_Staff",
+        "participant:Robot",
+        "location:Loading_Area",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run2",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Decoy_Object",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run2",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run2",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Environmental_Object",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run3",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run3",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run3",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "location:Ward_Entrance",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run4",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Decoy_Object",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run4",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Intermediate_Stop"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run4",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run5",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run5",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run5",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Maintenance",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run6",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Staff",
+        "location:Hallway_Section_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run6",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run6",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "location:Wrong_Ward",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run7",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run7",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run7",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run8",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Decoy_Object",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run8",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Alternate_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run8",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run9",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run9",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run9",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run10",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Staff",
+        "location:Hallway_Section_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run10",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG2_wrong_location_decoy__PC0__run10",
+      "case_id": "CG2_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Staff",
+        "location:Hallway_Section_A",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run1",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run1",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run1",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Maintenance_Staff",
+        "participant:Robot",
+        "location:Maintenance_Room",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run2",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run2",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run2",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "location:Room_203"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run3",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run3",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_Array",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run3",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run4",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run4",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run4",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Room_203",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run5",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run5",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": false,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run5",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "location:Room_203",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run6",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run6",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_Array",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run6",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run7",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray",
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run7",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "location:Room_203"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run7",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_Array",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run8",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run8",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_Array",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run8",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run9",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run9",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run9",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "location:Room_203"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run10",
+      "case_id": "CG3_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run10",
+      "case_id": "CG3_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG3_old_decoy__PC0__run10",
+      "case_id": "CG3_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "location:Room_203"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run1",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run1",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run1",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run2",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run2",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run2",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run3",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run3",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run3",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run4",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run4",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Passing_Staff",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run4",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run5",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run5",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run5",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run6",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Service_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run6",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Person",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run6",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Service_Robot",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run7",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Medicine_Tray",
+        "participant:Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run7",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unidentified_Person",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run7",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot_Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run8",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [
+        "Agent_Nurse"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run8",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run8",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run9",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run9",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unidentified_Person",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run9",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run10",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run10",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG4_nurse_separated_clean__PC0__run10",
+      "case_id": "CG4_nurse_separated_clean",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run1",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run1",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Environmental_Factor",
+        "location:Elevator_Shaft_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run1",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run2",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run2",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "location:Elevator_Shaft_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run2",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Maintenance_Staff",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run3",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run3",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run3",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run4",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot_A",
+        "participant:Robot_B",
+        "location:Hallway_3",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run4",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot_A",
+        "participant:Environmental_Obstacle",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run4",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot_A",
+        "participant:Staff_Member_X",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run5",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run5",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Air_Vent"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run5",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Decoy_Object",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run6",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run6",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "location:Elevator_Shaft_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run6",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [
+        "Agent_Nurse"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "location:Ward_4"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run7",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run7",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_External"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run7",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participant:Object_Decoy",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run8",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "location:Hallway_Section_3",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run8",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "location:Elevator_Shaft_B",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run8",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Maintenance",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run9",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Unknown_Agent",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run9",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run9",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [
+        "Agent_Nurse"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "location:Medicine_Prep_Room"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run10",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 1,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "location:Hallway_Section_3",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run10",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG5_nurse_separated_wrong_location_decoy__PC0__run10",
+      "case_id": "CG5_nurse_separated_wrong_location_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Unknown",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run1",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Patient",
+        "participant:Object_Decoy"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run1",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_CleaningStaff",
+        "location:Hallway_B"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run1",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray",
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run2",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "location:Transport_Route"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run2",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participant:Medicine_Tray",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run2",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Robot",
+        "participant:Environmental_Obstacle",
+        "location:Transport_Route",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run3",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run3",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Air_Current"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run3",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Old_Decoy",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run4",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Patient",
+        "participant:Object_Decoy"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run4",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_CleaningStaff",
+        "location:Hallway_B"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run4",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray",
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run5",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run5",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Cleaning_Staff",
+        "participant:Medicine_Tray",
+        "location:Ward_Intersection",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run5",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Environmental_Obstacle",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run6",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run6",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Cleaning_Staff",
+        "participant:Medicine_Tray",
+        "location:Ward_Entrance",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run6",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run7",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Patient",
+        "participant:Object_Decoy"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run7",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Agent_Cleaner"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run7",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray",
+        "PhysicalObject_Medicine1"
+      ],
+      "location": null,
+      "expressible_after_relinking": true,
+      "adequate_after_relinking": true,
+      "still_unresolved": []
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run8",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run8",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Cleaning_Staff",
+        "participant:Medicine_Tray",
+        "location:Ward_Intersection",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run8",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Sensor_System",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run9",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run9",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Cleaning_Staff",
+        "participant:Medicine_Tray",
+        "location:Ward_Intersection",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run9",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Medicine_Tray",
+        "participants:empty"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run10",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 1,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Corridor1",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run10",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 2,
+      "participants": [
+        "PhysicalObject_Medicine1"
+      ],
+      "location": "PhysicalPlace_Room101",
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot",
+        "participant:Old_Decoy"
+      ]
+    },
+    {
+      "run_id": "CG6_nurse_separated_old_decoy__PC0__run10",
+      "case_id": "CG6_nurse_separated_old_decoy",
+      "rank": 3,
+      "participants": [
+        "PhysicalObject_ShadowTray"
+      ],
+      "location": null,
+      "expressible_after_relinking": false,
+      "adequate_after_relinking": false,
+      "still_unresolved": [
+        "participant:Robot"
+      ]
+    }
+  ]
+}
