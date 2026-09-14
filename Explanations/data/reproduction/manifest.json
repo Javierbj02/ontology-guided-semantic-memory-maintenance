@@ -1,0 +1,154 @@
+{
+  "archive": "reference_outputs.zip",
+  "sha256": "b836eb7cbb0d5391fd52f52a32a19fcd74306f5cc973fc12254c5a617af73820",
+  "bytes": 4391998,
+  "suites": [
+    {
+      "name": "generation_suite",
+      "runs": 180,
+      "files": 902,
+      "configuration": {
+        "case_ids": [
+          "CG1_base_loss_clean",
+          "CG2_wrong_location_decoy",
+          "CG3_old_decoy",
+          "CG4_nurse_separated_clean",
+          "CG5_nurse_separated_wrong_location_decoy",
+          "CG6_nurse_separated_old_decoy"
+        ],
+        "conditions": [
+          "PC1",
+          "PC2",
+          "PC3"
+        ],
+        "runs_per_condition": 10,
+        "sleep_s": 0.0
+      }
+    },
+    {
+      "name": "generation_suite_ollama",
+      "runs": 180,
+      "files": 902,
+      "configuration": {
+        "case_ids": [
+          "CG1_base_loss_clean",
+          "CG2_wrong_location_decoy",
+          "CG3_old_decoy",
+          "CG4_nurse_separated_clean",
+          "CG5_nurse_separated_wrong_location_decoy",
+          "CG6_nurse_separated_old_decoy"
+        ],
+        "conditions": [
+          "PC1",
+          "PC2",
+          "PC3"
+        ],
+        "runs_per_condition": 10,
+        "provider": "ollama",
+        "model": "gemma4:31b-cloud",
+        "temperature": 0.2,
+        "sleep_s": 1.0
+      }
+    },
+    {
+      "name": "generation_suite_task_failure",
+      "runs": 180,
+      "files": 902,
+      "configuration": {
+        "case_ids": [
+          "WG1_base_failure_clean",
+          "WG2_wrong_resource_decoy",
+          "WG3_old_decoy",
+          "WG4_nurse_separated_clean",
+          "WG5_nurse_separated_wrong_resource_decoy",
+          "WG6_nurse_separated_old_decoy"
+        ],
+        "conditions": [
+          "PC1",
+          "PC2",
+          "PC3"
+        ],
+        "runs_per_condition": 10,
+        "provider": "cohere",
+        "model": "command-a-03-2025",
+        "temperature": 0.2,
+        "sleep_s": 0.0
+      }
+    },
+    {
+      "name": "generation_suite_task_failure_ollama",
+      "runs": 180,
+      "files": 902,
+      "configuration": {
+        "case_ids": [
+          "WG1_base_failure_clean",
+          "WG2_wrong_resource_decoy",
+          "WG3_old_decoy",
+          "WG4_nurse_separated_clean",
+          "WG5_nurse_separated_wrong_resource_decoy",
+          "WG6_nurse_separated_old_decoy"
+        ],
+        "conditions": [
+          "PC1",
+          "PC2",
+          "PC3"
+        ],
+        "runs_per_condition": 10,
+        "provider": "ollama",
+        "model": "gemma4:31b-cloud",
+        "temperature": 0.2,
+        "sleep_s": 1.0
+      }
+    },
+    {
+      "name": "baseline_suite",
+      "runs": 60,
+      "files": 182,
+      "configuration": {
+        "case_ids": [
+          "CG1_base_loss_clean",
+          "CG2_wrong_location_decoy",
+          "CG3_old_decoy",
+          "CG4_nurse_separated_clean",
+          "CG5_nurse_separated_wrong_location_decoy",
+          "CG6_nurse_separated_old_decoy"
+        ],
+        "condition": "PC0",
+        "runs_per_case": 10,
+        "provider": "cohere",
+        "model": "command-a-03-2025",
+        "temperature": 0.2
+      }
+    },
+    {
+      "name": "baseline_suite_ollama",
+      "runs": 60,
+      "files": 182,
+      "configuration": {
+        "case_ids": [
+          "CG1_base_loss_clean",
+          "CG2_wrong_location_decoy",
+          "CG3_old_decoy",
+          "CG4_nurse_separated_clean",
+          "CG5_nurse_separated_wrong_location_decoy",
+          "CG6_nurse_separated_old_decoy"
+        ],
+        "condition": "PC0",
+        "runs_per_case": 10,
+        "provider": "ollama",
+        "model": "gemma4:31b-cloud",
+        "temperature": 0.2
+      }
+    }
+  ],
+  "path_base": "Explanations",
+  "normalized_metadata": [
+    "suite_summary.jsonl: run_dir relative to Explanations"
+  ],
+  "provenance_fixture": {
+    "file": "provenance_proposal.json",
+    "source": "outputs/generation_suite/CG1_base_loss_clean/PC1/run_10/CG1_base_loss_clean__PC1__run10__result.json",
+    "candidate_rank": 1,
+    "sha256": "6e2858dfc499f23427e59390ecc7b4ddcc4c7ab08a4cf2ce75ac6bb5b0162c42"
+  }
+}
