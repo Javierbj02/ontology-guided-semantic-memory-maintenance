@@ -1,0 +1,2 @@
+http://www.ease-crc.org/ont/SOMA.owl#causesTransition
+http://www.ease-crc.org/ont/SOMA.owl#isCausedByEvent

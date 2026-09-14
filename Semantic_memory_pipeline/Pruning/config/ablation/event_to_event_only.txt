@@ -1,0 +1,4 @@
+http://www.ease-crc.org/ont/SOMA.owl#causes
+http://www.ease-crc.org/ont/SOMA.owl#directlyCauses
+http://www.ease-crc.org/ont/SOMA.owl#isReactionTo
+http://www.ease-crc.org/ont/SOMA.owl#isDirectReactionTo
