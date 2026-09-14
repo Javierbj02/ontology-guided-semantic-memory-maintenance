@@ -4,5 +4,3 @@ http://www.ease-crc.org/ont/SOMA.owl#directlyCauses
 http://www.ease-crc.org/ont/SOMA.owl#isCausedByEvent
 http://www.ease-crc.org/ont/SOMA.owl#isDirectReactionTo
 http://www.ease-crc.org/ont/SOMA.owl#isReactionTo
-http://www.ease-crc.org/ont/SOMA.owl#isOccurrenceOf
-http://www.ease-crc.org/ont/SOMA.owl#isOccurringIn

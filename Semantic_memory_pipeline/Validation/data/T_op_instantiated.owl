@@ -220,7 +220,7 @@ A same Entity can be given different descriptions, for example, an old cradle ca
   <rdfs:range rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Plan"/>
   <rdfs:comment xml:lang="en">The relation holding between an Event, and a Plan that is executed by the Event. 
 
-This relationship is used as a primitive which means â€˜following the sequence of actions in the plan as much as possibleâ€™.</rdfs:comment>
+This relationship is used as a primitive which means ‘following the sequence of actions in the plan as much as possible’.</rdfs:comment>
   <rdfs:label xml:lang="en">executes plan</rdfs:label>
 </owl:ObjectProperty>
 
@@ -1357,16 +1357,16 @@ As such, an explicit assertion is needed to make a Situation a nonmanifested one
 
 
 
-[Note] We use interaction as a general term, an occasion when two or more people or things communicate with or react to each other. For example, during a collaboration, a robot and a human interact when they exchange forces, and also when the robot is sharing its perception about the safety situation (e.g. by voice or lights). One example of non-interaction is when the robot monitores the humanâ€™s pose by means of sensors. 
+[Note] We use interaction as a general term, an occasion when two or more people or things communicate with or react to each other. For example, during a collaboration, a robot and a human interact when they exchange forces, and also when the robot is sharing its perception about the safety situation (e.g. by voice or lights). One example of non-interaction is when the robot monitores the human’s pose by means of sensors. 
 
 [Note] We use delegation also as a general term, the act of giving a particular job, duty, etc. to someone else. Since in a collaboration all the involved agents share the goal to be achieved, even when an agent delegates part of a plan, we understand that the agent is still responsible for that part of the plan. 
 
-[Note] We do not restrict the definition stating that the pursued goal must be achieved at the end of the collaboration, thus, being general and considering cases in which that is not true. Furthermore, the relationship â€˜executesPlanâ€™ is used here as a primitive which means â€˜following the sequence of actions in the plan as much as possibleâ€™. Hence, we do not consider this notion in the strictest sense, which would be to execute the whole plan. 
+[Note] We do not restrict the definition stating that the pursued goal must be achieved at the end of the collaboration, thus, being general and considering cases in which that is not true. Furthermore, the relationship ‘executesPlan’ is used here as a primitive which means ‘following the sequence of actions in the plan as much as possible’. Hence, we do not consider this notion in the strictest sense, which would be to execute the whole plan. 
 
-[Example] Letâ€™s consider that there is a robot and a human that are collaborating to fill the different compartments of a tray with work pieces. We will say that the collaboration exists as long as: 
-The robot and the human share and execute a Plan to fill the tray (e.g. sequence of steps to fill the tray). Note that the plan can be general: e.g. â€˜picking some work pieces and placing them on the tray until it is fullâ€™. The plan can be more specific: â€˜picking the work pieces from the top of a pile of pieces and placing them on the tray from the left to the right and from the closest to the furthest compartmentâ€™; 
-The robot and the human share the Goal to be achieved by the execution of the shared plan. It can also be general, e.g. â€˜all trayâ€™s compartments with a work pieceâ€™, or more specific, e.g. â€˜each trayâ€™s compartment full with a certain work pieceâ€™;
-The robot and the human interact and/or delegate to some of them when and where to execute some parts of the plan. Note that the agreement can be flexible: e.g. â€˜the part of the plan delegated to an agent must be finished within the next two daysâ€™; 
+[Example] Let’s consider that there is a robot and a human that are collaborating to fill the different compartments of a tray with work pieces. We will say that the collaboration exists as long as: 
+The robot and the human share and execute a Plan to fill the tray (e.g. sequence of steps to fill the tray). Note that the plan can be general: e.g. ‘picking some work pieces and placing them on the tray until it is full’. The plan can be more specific: ‘picking the work pieces from the top of a pile of pieces and placing them on the tray from the left to the right and from the closest to the furthest compartment’; 
+The robot and the human share the Goal to be achieved by the execution of the shared plan. It can also be general, e.g. ‘all tray’s compartments with a work piece’, or more specific, e.g. ‘each tray’s compartment full with a certain work piece’;
+The robot and the human interact and/or delegate to some of them when and where to execute some parts of the plan. Note that the agreement can be flexible: e.g. ‘the part of the plan delegated to an agent must be finished within the next two days’; 
 
 [Rationale] A Collaboration exists if and only if two or more agents share a plan, maintain a shared understanding about it through interaction, and share the goal to be achieved by the plan. Hence, there is an agreement among all the agents on what to do, when, where, why and how to do it, how the execution is distributed, and, if needed, who decides or how to decide (collaborations include supervision and delegation).</rdfs:comment>
   <rdfs:label xml:lang="en">Collaboration</rdfs:label>
