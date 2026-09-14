@@ -1,0 +1,258 @@
+{
+  "case_id": "CG1_base_loss_clean",
+  "condition": "PC1",
+  "schema_valid": true,
+  "parse_error": null,
+  "any_strict_pass": true,
+  "benchmark_result": {
+    "case_id": "CG1_base_loss_clean",
+    "condition": "PC1",
+    "schema_valid": true,
+    "parse_error": null,
+    "candidate_count": 3,
+    "average_existing_anchor_rate": 1.0,
+    "average_novel_schema_rate": 0.0,
+    "average_grounding_rate": 1.0,
+    "average_hallucination_rate": 0.0,
+    "candidates": [
+      {
+        "rank": 1,
+        "referenced_entities": [
+          "PhysicalObject_Medicine1",
+          "PhysicalPlace_Corridor1"
+        ],
+        "grounded_entities": [
+          "PhysicalObject_Medicine1",
+          "PhysicalPlace_Corridor1"
+        ],
+        "novel_schema_entities": [],
+        "invalid_entities": [],
+        "grounding_rate": 1.0,
+        "hallucination_rate": 0.0,
+        "existing_anchor_rate": 1.0,
+        "novel_schema_rate": 0.0
+      },
+      {
+        "rank": 2,
+        "referenced_entities": [
+          "Agent_Shadow",
+          "PhysicalObject_Medicine1",
+          "PhysicalPlace_Corridor1"
+        ],
+        "grounded_entities": [
+          "Agent_Shadow",
+          "PhysicalObject_Medicine1",
+          "PhysicalPlace_Corridor1"
+        ],
+        "novel_schema_entities": [],
+        "invalid_entities": [],
+        "grounding_rate": 1.0,
+        "hallucination_rate": 0.0,
+        "existing_anchor_rate": 1.0,
+        "novel_schema_rate": 0.0
+      },
+      {
+        "rank": 3,
+        "referenced_entities": [
+          "PhysicalObject_ShadowTray",
+          "PhysicalPlace_Corridor1"
+        ],
+        "grounded_entities": [
+          "PhysicalObject_ShadowTray",
+          "PhysicalPlace_Corridor1"
+        ],
+        "novel_schema_entities": [],
+        "invalid_entities": [],
+        "grounding_rate": 1.0,
+        "hallucination_rate": 0.0,
+        "existing_anchor_rate": 1.0,
+        "novel_schema_rate": 0.0
+      }
+    ]
+  },
+  "candidate_results": [
+    {
+      "compiled_candidate": {
+        "case_id": "CG1_base_loss_clean",
+        "rank": 1,
+        "event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+        "step_name": "GEN_CG1_base_loss_clean_PC1_R1",
+        "step": {
+          "name": "GEN_CG1_base_loss_clean_PC1_R1",
+          "types": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "DUL.Event"
+            ],
+            [
+              "MedicineFellOff",
+              "SOMA.EventType"
+            ]
+          ],
+          "asserts": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "SOMA.isOccurrenceOf",
+              "MedicineFellOff"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "DUL.hasParticipant",
+              "PhysicalObject_Medicine1"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "DUL.hasLocation",
+              "PhysicalPlace_Corridor1"
+            ]
+          ]
+        }
+      },
+      "probe_result": {
+        "scenario_id": "CG1_base_loss_clean__probe_r1",
+        "candidate_rank": 1,
+        "candidate_event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+        "status": "explained",
+        "failed_step": "Observed_loss_of_medicine",
+        "selected_support_event": "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+        "errors": [],
+        "raw_result": {
+          "scenario_id": "CG1_base_loss_clean__probe_r1",
+          "status": "explained",
+          "failed_step": "Observed_loss_of_medicine",
+          "errors": [],
+          "explanations": [
+            {
+              "event_name": "GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "event_iri": "https://w3id.org/ogwmm/ontologies/T_op.owl#GeneratedEvent_CG1_base_loss_clean_PC1_R1",
+              "reason": "Event GeneratedEvent_CG1_base_loss_clean_PC1_R1 was selected as the cause of Ep_7_PhysicalObject_Medicine1_hasLocation_PhysicalObject_ShadowTray for retract ('PhysicalObject_Medicine1', 'DUL.hasLocation', 'PhysicalObject_ShadowTray'):\n- When: E precedes Ep (birth_step(E)=6 < step(Ep)=7).\n- Where: E and Ep share a compatible location: loc(E)=PhysicalPlace_Corridor1, loc(Ep)=PhysicalObject_ShadowTray -> compatible.\n- Who: E and Ep share the main participant: PhysicalObject_Medicine1 (E participants: PhysicalObject_Medicine1).\n- How: E is linked to operational type/task: MedicineFellOff."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "compiled_candidate": {
+        "case_id": "CG1_base_loss_clean",
+        "rank": 2,
+        "event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+        "step_name": "GEN_CG1_base_loss_clean_PC1_R2",
+        "step": {
+          "name": "GEN_CG1_base_loss_clean_PC1_R2",
+          "types": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "DUL.Event"
+            ],
+            [
+              "ShadowInterference",
+              "SOMA.EventType"
+            ]
+          ],
+          "asserts": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "SOMA.isOccurrenceOf",
+              "ShadowInterference"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "DUL.hasParticipant",
+              "Agent_Shadow"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "DUL.hasParticipant",
+              "PhysicalObject_Medicine1"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "DUL.hasLocation",
+              "PhysicalPlace_Corridor1"
+            ]
+          ]
+        }
+      },
+      "probe_result": {
+        "scenario_id": "CG1_base_loss_clean__probe_r2",
+        "candidate_rank": 2,
+        "candidate_event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+        "status": "explained",
+        "failed_step": "Observed_loss_of_medicine",
+        "selected_support_event": "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+        "errors": [],
+        "raw_result": {
+          "scenario_id": "CG1_base_loss_clean__probe_r2",
+          "status": "explained",
+          "failed_step": "Observed_loss_of_medicine",
+          "errors": [],
+          "explanations": [
+            {
+              "event_name": "GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "event_iri": "https://w3id.org/ogwmm/ontologies/T_op.owl#GeneratedEvent_CG1_base_loss_clean_PC1_R2",
+              "reason": "Event GeneratedEvent_CG1_base_loss_clean_PC1_R2 was selected as the cause of Ep_7_PhysicalObject_Medicine1_hasLocation_PhysicalObject_ShadowTray for retract ('PhysicalObject_Medicine1', 'DUL.hasLocation', 'PhysicalObject_ShadowTray'):\n- When: E precedes Ep (birth_step(E)=6 < step(Ep)=7).\n- Where: E and Ep share a compatible location: loc(E)=PhysicalPlace_Corridor1, loc(Ep)=PhysicalObject_ShadowTray -> compatible.\n- Who: E and Ep share the main participant: PhysicalObject_Medicine1 (E participants: Agent_Shadow, PhysicalObject_Medicine1).\n- How: E is linked to operational type/task: ShadowInterference."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "compiled_candidate": {
+        "case_id": "CG1_base_loss_clean",
+        "rank": 3,
+        "event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+        "step_name": "GEN_CG1_base_loss_clean_PC1_R3",
+        "step": {
+          "name": "GEN_CG1_base_loss_clean_PC1_R3",
+          "types": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+              "DUL.Event"
+            ],
+            [
+              "TrayMalfunction",
+              "SOMA.EventType"
+            ]
+          ],
+          "asserts": [
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+              "SOMA.isOccurrenceOf",
+              "TrayMalfunction"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+              "DUL.hasParticipant",
+              "PhysicalObject_ShadowTray"
+            ],
+            [
+              "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+              "DUL.hasLocation",
+              "PhysicalPlace_Corridor1"
+            ]
+          ]
+        }
+      },
+      "probe_result": {
+        "scenario_id": "CG1_base_loss_clean__probe_r3",
+        "candidate_rank": 3,
+        "candidate_event_id": "GeneratedEvent_CG1_base_loss_clean_PC1_R3",
+        "status": "unexplained",
+        "failed_step": "Observed_loss_of_medicine",
+        "selected_support_event": null,
+        "errors": [
+          "Retract ('PhysicalObject_Medicine1', 'DUL.hasLocation', 'PhysicalObject_ShadowTray') in step 'Observed_loss_of_medicine' has no known causal explanation."
+        ],
+        "raw_result": {
+          "scenario_id": "CG1_base_loss_clean__probe_r3",
+          "status": "unexplained",
+          "failed_step": "Observed_loss_of_medicine",
+          "errors": [
+            "Retract ('PhysicalObject_Medicine1', 'DUL.hasLocation', 'PhysicalObject_ShadowTray') in step 'Observed_loss_of_medicine' has no known causal explanation."
+          ],
+          "explanations": []
+        }
+      }
+    }
+  ]
+}
