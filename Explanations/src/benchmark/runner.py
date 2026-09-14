@@ -17,14 +17,11 @@ class BenchmarkRunResult:
     parse_error: Optional[str]
     score: OutputScore
     compiled_candidates: List[CompiledCandidate]
+    candidate_output: Optional[CandidateOutput] = None
 
 
 def run_candidate_output(raw_output: str | Dict[str, Any]) -> BenchmarkRunResult:
-    """
-    Parse, score, and compile a candidate-generation output.
-
-    If parsing fails, return a schema-invalid result with no compiled candidates.
-    """
+    """Return a schema-invalid result with no compiled candidates if parsing fails."""
     try:
         parsed = parse_candidate_output(raw_output)
     except CandidateSchemaError as exc:
@@ -53,9 +50,6 @@ def run_candidate_output(raw_output: str | Dict[str, Any]) -> BenchmarkRunResult
 
 
 def run_parsed_candidate_output(candidate_output: CandidateOutput) -> BenchmarkRunResult:
-    """
-    Score and compile a previously parsed candidate output.
-    """
     case_ctx = get_case_context(candidate_output.case_id)
     score = score_candidate_output(candidate_output, case_ctx.known_entities)
     compiled = compile_candidate_output(candidate_output)
@@ -63,6 +57,7 @@ def run_parsed_candidate_output(candidate_output: CandidateOutput) -> BenchmarkR
     return BenchmarkRunResult(
         case_id=candidate_output.case_id,
         condition=candidate_output.condition,
+        candidate_output=candidate_output,
         schema_valid=True,
         parse_error=None,
         score=score,

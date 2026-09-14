@@ -21,7 +21,7 @@ def test_build_local_graph_context(monkeypatch):
             ("Agent_Shadow", "DUL.hasLocation", "PhysicalPlace_Corridor1"),
             ("Agent_Nurse", "DUL.hasLocation", "PhysicalPlace_Corridor1"),
             ("Agent_Shadow", "DUL.executesTask", "Task_FollowSupervisor"),
-            ("X", "DUL.isAbout", "Y"),  # should be ignored
+            ("X", "DUL.isAbout", "Y"),
         ],
     )
 

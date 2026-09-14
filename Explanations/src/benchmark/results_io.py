@@ -97,7 +97,16 @@ def experiment_result_summary_row(result: ExperimentRunResult) -> Dict[str, Any]
         if cand_result.probe_result.status == "explained"
     )
 
-    top1_probe = result.candidate_results[0].probe_result if result.candidate_results else None
+    probes = [cand_result.probe_result for cand_result in result.candidate_results]
+    adequate_count = sum(1 for p in probes if getattr(p, "adequate", False))
+    licensed_count = sum(1 for p in probes if getattr(p, "licensed_pattern", False))
+
+    mechanisms = {
+        cand.operational_projection.event_type
+        for cand in result.benchmark_result.candidate_output.candidates
+    } if getattr(result.benchmark_result, "candidate_output", None) else set()
+
+    top1_probe = probes[0] if probes else None
 
     return {
         "case_id": result.case_id,
@@ -109,6 +118,10 @@ def experiment_result_summary_row(result: ExperimentRunResult) -> Dict[str, Any]
         "average_hallucination_rate": result.benchmark_result.score.average_hallucination_rate,
         "any_strict_pass": result.any_strict_pass,
         "strict_pass_count": strict_pass_count,
+        "adequate_count": adequate_count,
+        "any_adequate": adequate_count > 0,
+        "licensed_pattern_count": licensed_count,
+        "distinct_mechanisms": len(mechanisms),
         "top1_status": None if top1_probe is None else top1_probe.status,
         "top1_selected_support_event": None if top1_probe is None else top1_probe.selected_support_event,
         "average_existing_anchor_rate": result.benchmark_result.score.average_existing_anchor_rate,

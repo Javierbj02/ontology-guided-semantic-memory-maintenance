@@ -39,16 +39,7 @@ def _safe_get_attr(obj, name: str, default):
 
 
 def build_local_graph_context(case_id: str) -> LocalGraphContext:
-    """
-    Build a compact local graph context from the case context object.
-
-    Expected case_context structure:
-    - known_entities: iterable[str]
-    - known_triples or triples or local_triples: iterable[(s, p, o)]   (optional)
-
-    If no triples are available yet, the function falls back to an empty triple set
-    plus the anchors that exist in known_entities.
-    """
+    """Use known anchors with an empty triple set when the case provides no triples."""
     case_ctx = get_case_context(case_id)
 
     known_entities = set(_safe_get_attr(case_ctx, "known_entities", set()) or set())
@@ -73,7 +64,6 @@ def build_local_graph_context(case_id: str) -> LocalGraphContext:
 
     active_anchors = [a for a in ANCHOR_ENTITIES if a in known_entities]
 
-    # Keep only triples touching at least one anchor directly
     filtered: List[Triple] = []
     entities_seen: Set[str] = set(active_anchors)
 
@@ -83,7 +73,6 @@ def build_local_graph_context(case_id: str) -> LocalGraphContext:
             entities_seen.add(s)
             entities_seen.add(o)
 
-    # One-hop expansion from already kept entities
     expanded: List[Triple] = list(filtered)
     for s, p, o in triples:
         if (s, p, o) in filtered:

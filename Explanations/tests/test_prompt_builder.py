@@ -13,7 +13,7 @@ def test_build_prompt_pc1():
     assert "tray" in prompt.lower()
     assert "wheels" in prompt.lower()
 
-    assert "Minimal symbolic anchors:" in prompt
+    assert "Identifiers that exist in the current memory:" in prompt
     assert "PhysicalObject_Medicine1" in prompt
     assert "PhysicalObject_ShadowTray" in prompt
     assert "Agent_Shadow" in prompt

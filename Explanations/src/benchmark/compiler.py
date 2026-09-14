@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from typing import List, Tuple
 
 from benchmark.candidate_schema import Candidate, CandidateOutput
+from validator.causal_validator import HYPOTHESIS_TAG
 from validator.runtime import Step
 
 
@@ -26,29 +27,23 @@ def _safe_token(text: str) -> str:
     return cleaned or "X"
 
 
-def make_generated_event_id(case_id: str, rank: int) -> str:
-    return f"GeneratedEvent_{_safe_token(case_id)}_R{rank}"
+def make_generated_event_id(case_id: str, rank: int,
+                            condition: str | None = None) -> str:
+    """Include the condition to prevent generated individuals colliding across conditions."""
+    suffix = f"_{_safe_token(condition)}" if condition else ""
+    return f"GeneratedEvent_{_safe_token(case_id)}{suffix}_R{rank}"
 
 
-def make_step_name(case_id: str, rank: int) -> str:
-    return f"GEN_{_safe_token(case_id)}_R{rank}"
+def make_step_name(case_id: str, rank: int, condition: str | None = None) -> str:
+    suffix = f"_{_safe_token(condition)}" if condition else ""
+    return f"GEN_{_safe_token(case_id)}{suffix}_R{rank}"
 
 
-def compile_candidate_to_step(case_id: str, candidate: Candidate) -> CompiledCandidate:
-    """
-    Compile a validated Candidate into a deterministic runtime Step.
-
-    Compilation rules:
-    - one generated event instance per candidate
-    - event instance is typed via projection.event_class
-    - event_type instance is typed as SOMA.EventType
-    - SOMA.isOccurrenceOf is always asserted
-    - participant assertions sorted alphabetically
-    - location assertion added last if present
-    """
+def compile_candidate_to_step(case_id: str, candidate: Candidate,
+                              condition: str | None = None) -> CompiledCandidate:
     projection = candidate.operational_projection
-    event_id = make_generated_event_id(case_id, candidate.rank)
-    step_name = make_step_name(case_id, candidate.rank)
+    event_id = make_generated_event_id(case_id, candidate.rank, condition)
+    step_name = make_step_name(case_id, candidate.rank, condition)
 
     asserts: List[Triple] = [
         (event_id, "SOMA.isOccurrenceOf", projection.event_type),
@@ -69,7 +64,7 @@ def compile_candidate_to_step(case_id: str, candidate: Candidate) -> CompiledCan
         asserts=asserts,
         retracts=[],
         updates=[],
-        tags=[],
+        tags=[HYPOTHESIS_TAG],
         deletes=[],
     )
 
@@ -85,5 +80,9 @@ def compile_candidate_to_step(case_id: str, candidate: Candidate) -> CompiledCan
 def compile_candidate_output(candidate_output: CandidateOutput) -> List[CompiledCandidate]:
     compiled: List[CompiledCandidate] = []
     for candidate in candidate_output.candidates:
-        compiled.append(compile_candidate_to_step(candidate_output.case_id, candidate))
+        compiled.append(
+            compile_candidate_to_step(
+                candidate_output.case_id, candidate, candidate_output.condition
+            )
+        )
     return compiled

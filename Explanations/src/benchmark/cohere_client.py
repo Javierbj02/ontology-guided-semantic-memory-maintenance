@@ -99,9 +99,6 @@ def _coerce_optional_int(value: Any) -> Optional[int]:
 
 
 def _json_safe(value: Any) -> Any:
-    """
-    Convert arbitrary SDK objects into JSON-safe values.
-    """
     if value is None or isinstance(value, (str, int, float, bool)):
         return value
 
@@ -134,10 +131,6 @@ def _shallow_debug_dict(obj: Any) -> Optional[Dict[str, Any]]:
     return result or None
 
 def extract_usage_metrics(response: Any) -> tuple[Optional[int], Optional[int], Optional[int]]:
-    """
-    Best-effort extraction of token usage from Cohere response metadata.
-    Safe if the fields are absent or the SDK changes slightly.
-    """
     usage = _get_attr_or_key(response, "usage")
     meta = _get_attr_or_key(response, "meta")
 

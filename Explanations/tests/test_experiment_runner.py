@@ -56,7 +56,6 @@ def test_run_generation_experiment_invalid():
     assert result.schema_valid is False
     assert result.parse_error is not None
 
-    # Schema-invalid payloads may still preserve top-level identifiers.
     assert result.benchmark_result.schema_valid is False
     assert result.benchmark_result.score.schema_valid is False
     assert result.benchmark_result.score.candidate_count == 0

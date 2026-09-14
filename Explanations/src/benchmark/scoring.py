@@ -63,12 +63,10 @@ def _is_novel_schema_entity(symbol: str) -> bool:
 def _candidate_referenced_entities(candidate: Candidate) -> List[str]:
     refs: List[str] = []
 
-    # Candidate-level entities
     refs.extend(candidate.participants)
     if candidate.location is not None:
         refs.append(candidate.location)
 
-    # Operational projection entities
     refs.extend(candidate.operational_projection.participants)
     if candidate.operational_projection.location is not None:
         refs.append(candidate.operational_projection.location)
@@ -162,11 +160,7 @@ def score_raw_output(
     raw_output: str | Dict[str, Any],
     known_entities: Set[str],
 ) -> OutputScore:
-    """
-    Parse and score a raw model output.
-
-    If parsing fails, return a schema-invalid score object instead of raising.
-    """
+    """Return a schema-invalid score instead of raising on malformed output."""
     try:
         parsed = parse_candidate_output(raw_output)
     except CandidateSchemaError as exc:

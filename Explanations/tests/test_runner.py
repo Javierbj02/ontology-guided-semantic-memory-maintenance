@@ -39,8 +39,8 @@ def test_run_candidate_output_valid():
     assert result.score.average_hallucination_rate == 0.0
 
     assert len(result.compiled_candidates) == 1
-    assert result.compiled_candidates[0].event_id == "GeneratedEvent_CG1_base_loss_clean_R1"
-    assert result.compiled_candidates[0].step.name == "GEN_CG1_base_loss_clean_R1"
+    assert result.compiled_candidates[0].event_id == "GeneratedEvent_CG1_base_loss_clean_PC3_R1"
+    assert result.compiled_candidates[0].step.name == "GEN_CG1_base_loss_clean_PC3_R1"
 
 
 def test_run_candidate_output_invalid():
@@ -55,7 +55,6 @@ def test_run_candidate_output_invalid():
     assert result.schema_valid is False
     assert result.parse_error is not None
 
-    # Schema-invalid payloads may still preserve top-level identifiers.
     assert result.score.schema_valid is False
     assert result.score.candidate_count == 0
     assert result.score.average_existing_anchor_rate == 0.0

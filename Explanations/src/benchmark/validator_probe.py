@@ -17,6 +17,8 @@ class ValidatorProbeResult:
     failed_step: Optional[str]
     selected_support_event: Optional[str]
     errors: List[str]
+    adequate: bool
+    licensed_pattern: bool
     raw_result: Dict[str, Any]
 
 
@@ -24,13 +26,7 @@ def prepare_probe_config(
     base_cfg: ExperimentConfig,
     compiled_candidate: CompiledCandidate,
 ) -> ExperimentConfig:
-    """
-    Create a new ExperimentConfig by inserting the compiled candidate step
-    immediately before the final step of the base scenario.
-
-    Assumption:
-    - the final step is the observed-loss step or the final validation-triggering step.
-    """
+    """Insert the proposal before the final step, which must trigger discrepancy validation."""
     if not base_cfg.steps:
         raise ValueError("Base ExperimentConfig has no steps.")
 
@@ -44,6 +40,7 @@ def prepare_probe_config(
         extra_ontology_paths=deepcopy(getattr(base_cfg, "extra_ontology_paths", [])),
         enable_reasoner=getattr(base_cfg, "enable_reasoner", True),
         strict_object_loss_mode=getattr(base_cfg, "strict_object_loss_mode", False),
+        policy=getattr(base_cfg, "policy", None),
     )
 
     base_scenario_id = getattr(base_cfg, "scenario_id", "probe_base")
@@ -56,9 +53,6 @@ def run_validator_probe(
     base_cfg: ExperimentConfig,
     compiled_candidate: CompiledCandidate,
 ) -> ValidatorProbeResult:
-    """
-    Prepare a probe config, run the experiment, and summarize the validator result.
-    """
     probe_cfg = prepare_probe_config(base_cfg, compiled_candidate)
     raw_result = run_experiment(probe_cfg)
 
@@ -68,6 +62,14 @@ def run_validator_probe(
         first_exp = explanations[0]
         selected_support_event = getattr(first_exp, "event_name", None)
 
+    own = [
+        entry
+        for entry in raw_result.get("gate_trace", []) or []
+        if entry.get("event") == compiled_candidate.event_id
+    ]
+    adequate = any(entry.get("adequate") for entry in own)
+    licensed = any(entry.get("licensed_pattern") for entry in own)
+
     return ValidatorProbeResult(
         scenario_id=raw_result.get("scenario_id"),
         candidate_rank=compiled_candidate.rank,
@@ -76,5 +78,7 @@ def run_validator_probe(
         failed_step=raw_result.get("failed_step"),
         selected_support_event=selected_support_event,
         errors=list(raw_result.get("errors", []) or []),
+        adequate=adequate,
+        licensed_pattern=licensed,
         raw_result=raw_result,
     )

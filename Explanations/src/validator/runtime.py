@@ -5,7 +5,8 @@ from typing import List, Tuple, Callable, Optional, Dict, Any
 from owlready2 import *
 
 from project_paths import owlready_file_uri, resolve_project_path
-from validator.causal_validator import causal_validator
+from validator.causal_validator import causal_validator, HYPOTHESIS_TAG
+from validator import provenance as prov
 
 Triple = Tuple[str, str, str]
 
@@ -28,6 +29,11 @@ class ExperimentConfig:
     extra_ontology_paths: List[str] = field(default_factory=list)
     enable_reasoner: bool = True
     strict_object_loss_mode: bool = False
+    policy: Any = None
+    track_provenance: bool = False
+    # Enforcement applies only when provenance tracking is enabled.
+    enforce_provenance: bool = True
+    snapshot_path: Optional[str] = None
 
 class OntologyRuntime:
     def __init__(self, ont_path: str, extra_paths: Optional[List[str]] = None):
@@ -47,14 +53,15 @@ class OntologyRuntime:
             return owlready_file_uri(resolve_project_path(p))
 
         base_uri = _as_file_uri(ont_path)
-        self.onto = get_ontology(base_uri).load()
+        # A separate world prevents assertions leaking between runs.
+        self.world = World()
+        self.onto = self.world.get_ontology(base_uri).load()
 
         self.extra_ontos = []
         for p in extra_paths:
-            o = get_ontology(_as_file_uri(p)).load()
+            o = self.world.get_ontology(_as_file_uri(p)).load()
             self.extra_ontos.append(o)
 
-        # Keep one namespace for entities loaded from the base and auxiliary ontologies.
         self.ns = types.SimpleNamespace()
         all_ontos = [self.onto] + self.extra_ontos
 
@@ -284,7 +291,7 @@ class OntologyRuntime:
     def _get_entity(self, qname_or_iri: str):
         s = qname_or_iri.strip()
         if s.startswith("http://") or s.startswith("https://"):
-            ent = default_world[s]
+            ent = self.world[s]
             if ent is not None:
                 return ent
             with self.onto:
@@ -370,7 +377,7 @@ class OntologyRuntime:
 
     def reason(self, label: str = "") -> float:
         t0 = time.time()
-        sync_reasoner(infer_property_values=False)
+        sync_reasoner(self.world, infer_property_values=False)
         inconsistent = list(self.onto.inconsistent_classes())
         if inconsistent:
             print(f"[Reason] Ontology inconsistent after '{label}':")
@@ -384,20 +391,61 @@ class OntologyRuntime:
     def _safe_filename(self, s: str) -> str:
         return "".join(c if (c.isalnum() or c in "-_.") else "_" for c in s)
 
+    def annotate_step_provenance(self, step: "Step", source: Optional[str] = None,
+                                 index: Optional[int] = None):
+        tags = list(getattr(step, "tags", []) or [])
+        is_generated = HYPOTHESIS_TAG in tags
+        record = prov.hypothesise if is_generated else prov.observe
+
+        annotated = 0
+        for inst_name, _class_qn in getattr(step, "types", []) or []:
+            inst = self._get_by_local_name(inst_name.split(".")[-1])
+            if inst is None:
+                continue
+            if record(self, inst, source=source):
+                annotated += 1
+                if index is not None:
+                    prov.set_sequence_index(self, inst, index)
+        if annotated:
+            kind = "generated/provisional" if is_generated else "observed"
+            print(f"[Provenance] {step.name}: {annotated} individual(s) as {kind}")
+        return annotated
+
+    def save_snapshot(self, path: str) -> str:
+        """Save the memory as RDF/XML, retaining the base ontology IRI."""
+        target = resolve_project_path(path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        self.onto.save(file=str(target), format="rdfxml")
+        print(f"[Snapshot] wrote {target}")
+        return str(target)
 
 
 def on_unexplained():
     print("\n[LLM] Generating candidate hypotheses...")
 
 
-
-
 def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplainedFn] = None):
-    rt = OntologyRuntime(cfg.ontology_path, extra_paths=getattr(cfg, "extra_ontology_paths", []))
+    extra_paths = list(getattr(cfg, "extra_ontology_paths", []) or [])
+    track_provenance = getattr(cfg, "track_provenance", False)
+    if track_provenance and prov.MAINTENANCE_ONTOLOGY_PATH not in extra_paths:
+        extra_paths.append(prov.MAINTENANCE_ONTOLOGY_PATH)
+
+    rt = OntologyRuntime(cfg.ontology_path, extra_paths=extra_paths)
     validator = causal_validator(
         rt,
         strict_object_loss_mode=getattr(cfg, "strict_object_loss_mode", False),
+        policy=getattr(cfg, "policy", None),
+        track_provenance=track_provenance,
+        enforce_provenance=getattr(cfg, "enforce_provenance", True),
     )
+
+    # Continue persisted sequence indices so temporal checks span sessions.
+    offset = 0
+    if track_provenance:
+        validator.seed_stored_events()
+        offset = prov.max_sequence_index(rt)
+        if offset:
+            print(f"[Provenance] continuing memory history from index {offset}")
 
     result = {
         "scenario_id": getattr(cfg, "scenario_id", None),
@@ -406,17 +454,22 @@ def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplained
         "errors": [],
         "explanations": [],
         "timing": [],
+        "gate_trace": [],
     }
 
     print("\n=== START EXPERIMENT ===")
     for i, step in enumerate(cfg.steps, 1):
-        print(f"\n--- Step {i}: {step.name} ---")
+        idx = i + offset
+        print(f"\n--- Step {idx}: {step.name} ---")
 
         t_step0 = time.time()
 
         if step.types:
             rt.apply_types(step.types)
-            validator.register_new_types(step, i)
+            validator.register_new_types(step, idx)
+            if track_provenance:
+                rt.annotate_step_provenance(
+                    step, source=getattr(cfg, "scenario_id", None), index=idx)
 
         rt.apply_triples(step.asserts, step.retracts, step.updates)
 
@@ -426,7 +479,7 @@ def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplained
             else:
                 print(f"[Reason] skipped for '{step.name}' (enable_reasoner=False)")
 
-            errors, explanations = validator.validate_step(step, i)
+            errors, explanations = validator.validate_step(step, idx)
 
             if errors:
                 print("\n[CAUSAL-VALIDATION] Unexplained changes:")
@@ -448,6 +501,7 @@ def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplained
                 result["errors"] = errors
                 result["explanations"] = explanations
                 result["timing"] = list(rt.timing)
+                result["gate_trace"] = list(validator.gate_trace)
                 break
             else:
                 print("\n[CAUSAL-VALIDATION] Causally explained changes:")
@@ -459,6 +513,7 @@ def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplained
                 result["errors"] = []
                 result["explanations"] = explanations
                 result["timing"] = list(rt.timing)
+                result["gate_trace"] = list(validator.gate_trace)
 
         if step.deletes:
             validator.unregister_deleted(step.deletes)
@@ -470,6 +525,12 @@ def run_experiment(cfg: ExperimentConfig, on_unexplained: Optional[OnUnexplained
     print("Timings:")
     for label, dt in rt.timing:
         print(f"  {label}: {dt:.3f}s")
+
+    snapshot_path = getattr(cfg, "snapshot_path", None)
+    if snapshot_path:
+        result["snapshot_path"] = rt.save_snapshot(snapshot_path)
+        if track_provenance:
+            result["committed_generated"] = prov.committed_generated_events(rt)
 
     result["timing"] = list(rt.timing)
     return result

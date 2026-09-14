@@ -27,12 +27,6 @@ class ExperimentRunResult:
 
 
 def run_generation_experiment(raw_output: str | Dict[str, Any]) -> ExperimentRunResult:
-    """
-    End-to-end local experiment runner:
-    - parse and score output
-    - compile candidates
-    - probe each candidate against the corresponding unresolved benchmark case
-    """
     benchmark_result = run_candidate_output(raw_output)
 
     if not benchmark_result.schema_valid:

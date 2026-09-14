@@ -1,3 +1,4 @@
+from benchmark.policy import OBJECT_LOSS_POLICY
 from validator.runtime import ExperimentConfig, Step, run_experiment
 from scenarios.common_delivery_prefix import build_common_prefix, build_observed_loss_step
 
@@ -25,6 +26,7 @@ cfg_cg5 = ExperimentConfig(
     ],
     enable_reasoner=False,
     strict_object_loss_mode=True,
+    policy=OBJECT_LOSS_POLICY,
 )
 cfg_cg5.scenario_id = "CG5_nurse_separated_wrong_location_decoy"
 
