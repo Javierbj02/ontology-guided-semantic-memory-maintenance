@@ -26,9 +26,14 @@ target/
 # Local tooling
 .vscode/
 .idea/
-.github/java-upgrade/
+.github
+.release-check/
+
+decomp.log
 
 # Generated experiment artifacts
 Explanations/outputs/
+Explanations/results/_regr*.jsonl
+Explanations/results/generation_suite/suite_summary_old.jsonl
 Semantic_memory_pipeline/Pruning/output/
 Semantic_memory_pipeline/Pruning/*_benchmark.txt

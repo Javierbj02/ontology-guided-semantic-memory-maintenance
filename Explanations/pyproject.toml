@@ -12,6 +12,8 @@ dependencies = [
     "owlready2>=0.46",
     "python-dotenv>=1",
     "rdflib>=7",
+    # Statistical results were computed with SciPy 1.17.1.
+    "scipy>=1.17",
 ]
 
 [project.optional-dependencies]
