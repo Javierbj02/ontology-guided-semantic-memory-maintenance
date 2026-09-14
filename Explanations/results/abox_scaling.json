@@ -1,0 +1,90 @@
+[
+  {
+    "padding_events": 0,
+    "individuals": 17,
+    "assertions": 36,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.013
+  },
+  {
+    "padding_events": 0,
+    "individuals": 17,
+    "assertions": 36,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.016
+  },
+  {
+    "padding_events": 100,
+    "individuals": 417,
+    "assertions": 536,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.11
+  },
+  {
+    "padding_events": 100,
+    "individuals": 417,
+    "assertions": 536,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.112
+  },
+  {
+    "padding_events": 500,
+    "individuals": 2017,
+    "assertions": 2536,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.7
+  },
+  {
+    "padding_events": 500,
+    "individuals": 2017,
+    "assertions": 2536,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.002,
+    "whole_run_s": 0.717
+  },
+  {
+    "padding_events": 2000,
+    "individuals": 8017,
+    "assertions": 10036,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 5.861
+  },
+  {
+    "padding_events": 2000,
+    "individuals": 8017,
+    "assertions": 10036,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0066,
+    "whole_run_s": 5.994
+  }
+]

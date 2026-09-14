@@ -1,0 +1,92 @@
+[
+  {
+    "padding_events": 0,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.015
+  },
+  {
+    "padding_events": 0,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.013
+  },
+  {
+    "padding_events": 100,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.115
+  },
+  {
+    "padding_events": 100,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 0.112
+  },
+  {
+    "padding_events": 500,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.002,
+    "whole_run_s": 0.722
+  },
+  {
+    "padding_events": 500,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0016,
+    "whole_run_s": 0.727
+  },
+  {
+    "padding_events": 1000,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 1.933
+  },
+  {
+    "padding_events": 1000,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 1.965
+  },
+  {
+    "padding_events": 2000,
+    "distractors": "hard",
+    "window": "deployed (w=2)",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 5.914
+  },
+  {
+    "padding_events": 2000,
+    "distractors": "hard",
+    "window": "no bound",
+    "status": "explained",
+    "support": "Action_TakeMedicine",
+    "validation_step_s": 0.0,
+    "whole_run_s": 5.955
+  }
+]
