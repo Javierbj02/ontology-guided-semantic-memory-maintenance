@@ -1,0 +1,18 @@
+Ontology: enrichment_variants\T_op_structural_domain_range.owl
+Reasoner: HermiT
+Total execution time: 55.7665 seconds
+
+ONTOLOGY STATISTICS:
+Estimated axioms: 1940
+Entity counts are reported by Semantic_memory_pipeline/results.py,
+which applies one counting criterion across the whole pipeline.
+
+INSTANCE CREATION BENCHMARK:
+Instances created: 8
+Time: 0.000000000 seconds
+
+REASONER BENCHMARK (HermiT):
+Time: 55.7507 seconds
+
+LOAD TIME:
+0.0158 seconds

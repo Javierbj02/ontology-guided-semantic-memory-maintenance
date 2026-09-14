@@ -1,0 +1,19 @@
+Ontology: variants\T_op_RANDOMAX.owl
+Reasoner: HermiT
+Total execution time: 0.7828 seconds
+
+ONTOLOGY STATISTICS:
+Estimated axioms: 1631
+Entity counts are reported by Semantic_memory_pipeline/results.py,
+which applies one counting criterion across the whole pipeline.
+
+INSTANCE CREATION BENCHMARK:
+Instances created: 8
+Time: 0.016066790 seconds
+Speed: 497.92 instances/second
+
+REASONER BENCHMARK (HermiT):
+Time: 0.7591 seconds
+
+LOAD TIME:
+0.0077 seconds

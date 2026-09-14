@@ -1,0 +1,19 @@
+Ontology: variants\T_op_STAR.owl
+Reasoner: HermiT
+Total execution time: 4.2180 seconds
+
+ONTOLOGY STATISTICS:
+Estimated axioms: 1059
+Entity counts are reported by Semantic_memory_pipeline/results.py,
+which applies one counting criterion across the whole pipeline.
+
+INSTANCE CREATION BENCHMARK:
+Instances created: 8
+Time: 0.002005100 seconds
+Speed: 3989.83 instances/second
+
+REASONER BENCHMARK (HermiT):
+Time: 4.2055 seconds
+
+LOAD TIME:
+0.0080 seconds

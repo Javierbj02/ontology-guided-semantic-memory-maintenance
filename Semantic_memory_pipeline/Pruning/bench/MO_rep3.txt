@@ -1,0 +1,18 @@
+Ontology: MO.owl
+Reasoner: HermiT
+Total execution time: 483.4473 seconds
+
+ONTOLOGY STATISTICS:
+Estimated axioms: 8789
+Entity counts are reported by Semantic_memory_pipeline/results.py,
+which applies one counting criterion across the whole pipeline.
+
+INSTANCE CREATION BENCHMARK:
+Instances created: 8
+Time: 0.000000000 seconds
+
+REASONER BENCHMARK (HermiT):
+Time: 483.3636 seconds
+
+LOAD TIME:
+0.0588 seconds
