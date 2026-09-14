@@ -10,6 +10,12 @@ from scenarios.benchmark_generation.case_cg3_old_decoy import cfg_cg3
 from scenarios.benchmark_generation.case_cg4_nurse_separated_clean import cfg_cg4
 from scenarios.benchmark_generation.case_cg5_nurse_separated_wrong_location_decoy import cfg_cg5
 from scenarios.benchmark_generation.case_cg6_nurse_separated_old_decoy import cfg_cg6
+from scenarios.benchmark_generation.case_wg1_base_failure_clean import cfg_wg1
+from scenarios.benchmark_generation.case_wg2_wrong_resource_decoy import cfg_wg2
+from scenarios.benchmark_generation.case_wg3_old_decoy import cfg_wg3
+from scenarios.benchmark_generation.case_wg4_nurse_separated_clean import cfg_wg4
+from scenarios.benchmark_generation.case_wg5_nurse_separated_wrong_resource_decoy import cfg_wg5
+from scenarios.benchmark_generation.case_wg6_nurse_separated_old_decoy import cfg_wg6
 
 
 SCENARIO_REGISTRY: Dict[str, ExperimentConfig] = {
@@ -19,6 +25,12 @@ SCENARIO_REGISTRY: Dict[str, ExperimentConfig] = {
     "CG4_nurse_separated_clean": cfg_cg4,
     "CG5_nurse_separated_wrong_location_decoy": cfg_cg5,
     "CG6_nurse_separated_old_decoy": cfg_cg6,
+    "WG1_base_failure_clean": cfg_wg1,
+    "WG2_wrong_resource_decoy": cfg_wg2,
+    "WG3_old_decoy": cfg_wg3,
+    "WG4_nurse_separated_clean": cfg_wg4,
+    "WG5_nurse_separated_wrong_resource_decoy": cfg_wg5,
+    "WG6_nurse_separated_old_decoy": cfg_wg6,
 }
 
 

@@ -1,0 +1,117 @@
+{
+  "attribution": {
+    "W1": {
+      "status": "explained",
+      "selected": "Action_TakeMedicine",
+      "candidates": [
+        {
+          "event": "Action_DeliverMedicine",
+          "outcome": "skipped: is the subject of the discrepancy"
+        },
+        {
+          "event": "Action_TakeMedicine",
+          "outcome": "accepted as candidate support"
+        }
+      ]
+    },
+    "W2": {
+      "status": "explained",
+      "selected": "Action_TakeMedicine",
+      "candidates": [
+        {
+          "event": "Action_AdjustTray",
+          "outcome": "rejected by C_part (no shared resource)"
+        },
+        {
+          "event": "Action_TakeMedicine",
+          "outcome": "accepted as candidate support"
+        }
+      ]
+    },
+    "W3": {
+      "status": "unexplained",
+      "selected": null,
+      "candidates": [
+        {
+          "event": "Action_DeliverMedicine",
+          "outcome": "skipped: is the subject of the discrepancy"
+        }
+      ]
+    },
+    "W4": {
+      "status": "unexplained",
+      "selected": null,
+      "candidates": [
+        {
+          "event": "Action_DeliverMedicine",
+          "outcome": "skipped: is the subject of the discrepancy"
+        },
+        {
+          "event": "Action_TakeClipboard",
+          "outcome": "rejected by C_part (no shared resource)"
+        }
+      ]
+    },
+    "W5": {
+      "status": "unexplained",
+      "selected": null,
+      "candidates": []
+    },
+    "W6": {
+      "status": "unexplained",
+      "selected": null,
+      "candidates": [
+        {
+          "event": "Action_DeliverMedicine",
+          "outcome": "skipped: is the subject of the discrepancy"
+        },
+        {
+          "event": "Action_HandleMedicine",
+          "outcome": "rejected by C_mech (no task anchoring)"
+        }
+      ]
+    }
+  },
+  "ablations": {
+    "affected_entity_anchor": {
+      "W1": "unexplained",
+      "W2": "unexplained"
+    },
+    "no_resource_filter": {
+      "W2": {
+        "status": "explained",
+        "selected": "Action_TakeMedicine"
+      },
+      "W4": {
+        "status": "explained",
+        "selected": "Action_TakeClipboard"
+      }
+    }
+  },
+  "reasoner": {
+    "W1": {
+      "status": "explained",
+      "selected": "Action_TakeMedicine"
+    },
+    "W2": {
+      "status": "explained",
+      "selected": "Action_TakeMedicine"
+    },
+    "W3": {
+      "status": "unexplained",
+      "selected": null
+    },
+    "W4": {
+      "status": "explained",
+      "selected": "Action_TakeClipboard"
+    },
+    "W5": {
+      "status": "unexplained",
+      "selected": null
+    },
+    "W6": {
+      "status": "unexplained",
+      "selected": null
+    }
+  }
+}

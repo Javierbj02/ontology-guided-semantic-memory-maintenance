@@ -108,7 +108,6 @@ def build_common_prefix(extra_types=None, extra_asserts=None):
     ]
     
     
-    
 def build_observed_loss_step():
     return Step(
         name="Observed_loss_of_medicine",
@@ -123,3 +122,30 @@ def build_observed_loss_step():
     
 def build_padding_step(name: str):
     return Step(name=name)
+
+
+# Use DUL.hasRegion because pruning removed SOMA.hasExecutionState.
+
+def build_delivery_in_progress_step():
+    return Step(
+        name="Delivery_in_progress",
+        types=[("Action_DeliverMedicine", "DUL.Action")],
+        asserts=[
+            ("Action_DeliverMedicine", "DUL.hasParticipant", "Agent_Shadow"),
+            ("Action_DeliverMedicine", "DUL.hasParticipant", "PhysicalObject_Medicine1"),
+            ("Action_DeliverMedicine", "DUL.executesTask", "Task_DeliverMedicine"),
+            ("Action_DeliverMedicine", "DUL.hasLocation", "PhysicalPlace_Corridor1"),
+        ],
+    )
+
+
+def build_observed_task_failure_step():
+    return Step(
+        name="Observed_delivery_failure",
+        types=[],
+        asserts=[
+            ("Action_DeliverMedicine", "DUL.hasRegion", "ExecutionState_Failed"),
+        ],
+        retracts=[],
+        updates=[],
+    )

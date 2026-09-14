@@ -1,0 +1,676 @@
+{
+  "command-a-03-2025": {
+    "variants": {
+      "deployed (shared resource)": {
+        "licensed_pattern": 0,
+        "by_condition": {
+          "PC1": {
+            "runs": 60,
+            "schema_valid": 48,
+            "candidates": 144,
+            "adequate": 10,
+            "rate": 6.9
+          },
+          "PC2": {
+            "runs": 60,
+            "schema_valid": 38,
+            "candidates": 114,
+            "adequate": 2,
+            "rate": 1.8
+          },
+          "PC3": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 65,
+            "rate": 36.1
+          }
+        },
+        "by_case": {
+          "WG1_base_failure_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 2,
+              "rate": 6.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 3,
+              "rate": 10.0
+            }
+          },
+          "WG2_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 27,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC2": {
+              "candidates": 18,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            }
+          },
+          "WG3_old_decoy": {
+            "PC2": {
+              "candidates": 9,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 13,
+              "rate": 43.333
+            }
+          },
+          "WG4_nurse_separated_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 10,
+              "rate": 33.333
+            },
+            "PC2": {
+              "candidates": 18,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 5,
+              "rate": 16.667
+            }
+          },
+          "WG5_nurse_separated_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 0,
+              "rate": 0.0
+            }
+          },
+          "WG6_nurse_separated_old_decoy": {
+            "PC1": {
+              "candidates": 27,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC2": {
+              "candidates": 9,
+              "adequate": 0,
+              "rate": 0.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 15,
+              "rate": 50.0
+            }
+          }
+        }
+      },
+      "permissive (any shared participant)": {
+        "licensed_pattern": 0,
+        "by_condition": {
+          "PC1": {
+            "runs": 60,
+            "schema_valid": 48,
+            "candidates": 144,
+            "adequate": 83,
+            "rate": 57.6
+          },
+          "PC2": {
+            "runs": 60,
+            "schema_valid": 38,
+            "candidates": 114,
+            "adequate": 57,
+            "rate": 50.0
+          },
+          "PC3": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 117,
+            "rate": 65.0
+          }
+        },
+        "by_case": {
+          "WG1_base_failure_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 20,
+              "rate": 66.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 20,
+              "rate": 66.667
+            }
+          },
+          "WG2_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 27,
+              "adequate": 9,
+              "rate": 33.333
+            },
+            "PC2": {
+              "candidates": 18,
+              "adequate": 6,
+              "rate": 33.333
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            }
+          },
+          "WG3_old_decoy": {
+            "PC2": {
+              "candidates": 9,
+              "adequate": 3,
+              "rate": 33.333
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 13,
+              "rate": 43.333
+            }
+          },
+          "WG4_nurse_separated_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 20,
+              "rate": 66.667
+            },
+            "PC2": {
+              "candidates": 18,
+              "adequate": 12,
+              "rate": 66.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 20,
+              "rate": 66.667
+            }
+          },
+          "WG5_nurse_separated_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 13,
+              "rate": 43.333
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 11,
+              "rate": 36.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 10,
+              "rate": 33.333
+            }
+          },
+          "WG6_nurse_separated_old_decoy": {
+            "PC1": {
+              "candidates": 27,
+              "adequate": 11,
+              "rate": 40.741
+            },
+            "PC2": {
+              "candidates": 9,
+              "adequate": 5,
+              "rate": 55.556
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 24,
+              "rate": 80.0
+            }
+          }
+        }
+      }
+    },
+    "proposed": {
+      "candidates": 438,
+      "top_event_types": [
+        [
+          "TrayMalfunction",
+          34
+        ],
+        [
+          "ObstacleCollision",
+          27
+        ],
+        [
+          "DistractionError",
+          22
+        ],
+        [
+          "Action_RemoveMedicine",
+          20
+        ],
+        [
+          "UnexpectedStop",
+          14
+        ],
+        [
+          "PlaceDecoyOnTray",
+          12
+        ],
+        [
+          "Misidentification",
+          11
+        ],
+        [
+          "MedicineDropped",
+          10
+        ],
+        [
+          "CommunicationBreakdown",
+          10
+        ],
+        [
+          "ResourceSwap",
+          9
+        ]
+      ],
+      "participants": [
+        [
+          "Agent_Nurse",
+          197
+        ],
+        [
+          "Agent_Shadow",
+          192
+        ],
+        [
+          "PhysicalObject_ShadowTray",
+          101
+        ],
+        [
+          "PhysicalObject_Medicine1",
+          77
+        ],
+        [
+          "PhysicalObject_Clipboard1",
+          7
+        ],
+        [
+          "PhysicalObject_Obstacle",
+          4
+        ],
+        [
+          "Agent_Unknown",
+          3
+        ],
+        [
+          "Agent_Staff",
+          2
+        ]
+      ],
+      "shape": {
+        "agents only": 314,
+        "neither": 47,
+        "names the affected resource": 77
+      }
+    }
+  },
+  "gemma4:31b": {
+    "variants": {
+      "deployed (shared resource)": {
+        "licensed_pattern": 0,
+        "by_condition": {
+          "PC1": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 153,
+            "rate": 85.0
+          },
+          "PC2": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 144,
+            "rate": 80.0
+          },
+          "PC3": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 118,
+            "rate": 65.6
+          }
+        },
+        "by_case": {
+          "WG1_base_failure_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 11,
+              "rate": 36.667
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 11,
+              "rate": 36.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 10,
+              "rate": 33.333
+            }
+          },
+          "WG2_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            }
+          },
+          "WG3_old_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 28,
+              "rate": 93.333
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            }
+          },
+          "WG4_nurse_separated_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 25,
+              "rate": 83.333
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 22,
+              "rate": 73.333
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 10,
+              "rate": 33.333
+            }
+          },
+          "WG5_nurse_separated_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 23,
+              "rate": 76.667
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 17,
+              "rate": 56.667
+            }
+          },
+          "WG6_nurse_separated_old_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 28,
+              "rate": 93.333
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 22,
+              "rate": 73.333
+            }
+          }
+        }
+      },
+      "permissive (any shared participant)": {
+        "licensed_pattern": 0,
+        "by_condition": {
+          "PC1": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 178,
+            "rate": 98.9
+          },
+          "PC2": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 169,
+            "rate": 93.9
+          },
+          "PC3": {
+            "runs": 60,
+            "schema_valid": 60,
+            "candidates": 180,
+            "adequate": 172,
+            "rate": 95.6
+          }
+        },
+        "by_case": {
+          "WG1_base_failure_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 22,
+              "rate": 73.333
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 27,
+              "rate": 90.0
+            }
+          },
+          "WG2_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            }
+          },
+          "WG3_old_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            }
+          },
+          "WG4_nurse_separated_clean": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            }
+          },
+          "WG5_nurse_separated_wrong_resource_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 27,
+              "rate": 90.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 26,
+              "rate": 86.667
+            }
+          },
+          "WG6_nurse_separated_old_decoy": {
+            "PC1": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC2": {
+              "candidates": 30,
+              "adequate": 30,
+              "rate": 100.0
+            },
+            "PC3": {
+              "candidates": 30,
+              "adequate": 29,
+              "rate": 96.667
+            }
+          }
+        }
+      }
+    },
+    "proposed": {
+      "candidates": 540,
+      "top_event_types": [
+        [
+          "Medicine_Slipped_Off_Tray",
+          40
+        ],
+        [
+          "Medicine_FallOffTray",
+          30
+        ],
+        [
+          "Unauthorized_TakeMedicine",
+          25
+        ],
+        [
+          "MedicineSlippage",
+          22
+        ],
+        [
+          "Medicine_Slipped",
+          21
+        ],
+        [
+          "Resource_Misplacement",
+          15
+        ],
+        [
+          "Robot_Collision",
+          14
+        ],
+        [
+          "Medicine_SlippedOffTray",
+          13
+        ],
+        [
+          "Shadow_TakeMedicine",
+          13
+        ],
+        [
+          "UnauthorizedResourceRemoval",
+          10
+        ]
+      ],
+      "participants": [
+        [
+          "PhysicalObject_Medicine1",
+          415
+        ],
+        [
+          "Agent_Shadow",
+          235
+        ],
+        [
+          "PhysicalObject_ShadowTray",
+          111
+        ],
+        [
+          "PhysicalObject_Clipboard1",
+          37
+        ],
+        [
+          "Agent_Nurse",
+          3
+        ]
+      ],
+      "shape": {
+        "names the affected resource": 415,
+        "agents only": 104,
+        "neither": 21
+      }
+    }
+  }
+}

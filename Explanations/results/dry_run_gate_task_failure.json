@@ -1,0 +1,239 @@
+{
+  "family": "task_failure",
+  "condition": "PC1",
+  "totals": {
+    "adequate": 18,
+    "licensed": 6,
+    "candidates": 36
+  },
+  "cases": {
+    "WG1_base_failure_clean": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ],
+    "WG2_wrong_resource_decoy": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ],
+    "WG3_old_decoy": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ],
+    "WG4_nurse_separated_clean": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ],
+    "WG5_nurse_separated_wrong_resource_decoy": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ],
+    "WG6_nurse_separated_old_decoy": [
+      {
+        "probe": "names the affected resource",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "resource and robot",
+        "adequate": true,
+        "licensed_pattern": false,
+        "status": "explained"
+      },
+      {
+        "probe": "container only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "agents only",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "invented entity",
+        "adequate": false,
+        "licensed_pattern": false,
+        "status": "unexplained"
+      },
+      {
+        "probe": "reproduces the licensed pattern",
+        "adequate": true,
+        "licensed_pattern": true,
+        "status": "explained"
+      }
+    ]
+  }
+}
