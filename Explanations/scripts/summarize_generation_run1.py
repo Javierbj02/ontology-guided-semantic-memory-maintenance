@@ -1,12 +1,20 @@
 from __future__ import annotations
 
-import json
+import sys
 from collections import Counter, defaultdict
+from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+SRC_DIR = PROJECT_ROOT / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from benchmark.candidate_schema import CandidateSchemaError, parse_candidate_output
+
+
 ROOT = PROJECT_ROOT / "outputs" / "generation_suite"
 OUT_PATH = PROJECT_ROOT / "results" / "generation_suite" / "run1_candidate_summary.md"
 
@@ -24,7 +32,7 @@ def infer_family(case_id: str) -> str:
 
 
 def load_raw_output(path: Path) -> Dict[str, Any]:
-    return json.loads(path.read_text(encoding="utf-8"))
+    return asdict(parse_candidate_output(path.read_text(encoding="utf-8-sig")))
 
 
 def find_run1_raw_outputs(root: Path) -> List[Path]:
@@ -73,12 +81,18 @@ def main() -> int:
         raise FileNotFoundError(f"No run_1 raw outputs found under {ROOT}")
 
     rows: List[Dict[str, Any]] = []
+    invalid_runs = []
 
     top1_by_condition = Counter()
     top1_by_family_condition = defaultdict(Counter)
 
     for path in paths:
-        data = load_raw_output(path)
+        source_path = path.relative_to(PROJECT_ROOT).as_posix()
+        try:
+            data = load_raw_output(path)
+        except CandidateSchemaError as exc:
+            invalid_runs.append((source_path, str(exc)))
+            continue
         case_id = data["case_id"]
         condition = data["condition"]
         family = infer_family(case_id)
@@ -98,13 +112,21 @@ def main() -> int:
                 "condition": condition,
                 "family": family,
                 "candidates": candidates,
-                "source_path": str(path),
+                "source_path": source_path,
             }
         )
 
     lines: List[str] = []
     lines.append("# Candidate-generation qualitative summary (run_1)")
     lines.append("")
+    lines.append(f"Runs: {len(paths)} total, {len(rows)} schema-valid, {len(invalid_runs)} invalid. Frequencies below include schema-valid runs only.")
+    lines.append("")
+    if invalid_runs:
+        lines.append("## Invalid runs")
+        lines.append("")
+        for source_path, error in invalid_runs:
+            lines.append(f"- `{source_path}`: {' '.join(error.splitlines())}")
+        lines.append("")
 
     lines.append("## Top-1 hypothesis frequencies by condition")
     lines.append("")

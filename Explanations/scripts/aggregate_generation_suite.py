@@ -33,10 +33,7 @@ def _read_jsonl(path: Path) -> List[Dict[str, Any]]:
 
 
 def _deduplicate_rows(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """
-    Keep only the latest row for each (case_id, condition, run_index).
-    This removes stale rows left in suite_summary.jsonl from previous executions.
-    """
+    """Keep the latest row for each (case_id, condition, run_index)."""
     latest: Dict[tuple, Dict[str, Any]] = {}
 
     for row in rows:

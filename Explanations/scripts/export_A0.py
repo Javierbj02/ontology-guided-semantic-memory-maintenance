@@ -6,18 +6,21 @@ SRC_DIR = PROJECT_ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from owlready2 import Thing, ThingClass
+from rdflib import Graph, Literal, OWL, RDF, URIRef
 from validator.runtime import OntologyRuntime
 from scenarios.nominal import cfg_nominal
 from project_paths import resolve_project_path
 
 
-
 TARGET_STEP = "Move_to_corridor"
 OUTPUT_PATH = resolve_project_path("data/ontologies/A_0.owl")
 
-def is_event_class(cls):
-    name = getattr(cls, "name", "").lower()
+SCENARIO_NS = "https://w3id.org/ogwmm/ontologies/"
+SOURCE_IRI = SCENARIO_NS + "T_op.owl"
+SNAPSHOT_IRI = SCENARIO_NS + "A_0.owl"
+
+def is_event_class(name):
+    name = name.lower()
     return (
         name == "action"
         or name == "event"
@@ -25,11 +28,79 @@ def is_event_class(cls):
         or name.endswith("event")
     )
 
-def iter_values(prop, ind):
-    vals = prop[ind]
-    if isinstance(vals, list):
-        return vals
-    return [vals]
+def local_name(iri):
+    text = str(iri)
+    return text.rsplit("#", 1)[-1].rsplit("/", 1)[-1]
+
+def rewrite_base_iri(path):
+    """Rename the snapshot namespace while preserving imported ontology vocabulary."""
+    graph = Graph()
+    graph.parse(path)
+    individuals = set(graph.subjects(RDF.type, OWL.NamedIndividual))
+    in_namespace = {
+        node
+        for triple in graph
+        for node in triple
+        if isinstance(node, URIRef) and str(node).startswith(SOURCE_IRI + "#")
+    }
+    unexpected = in_namespace - individuals
+    if unexpected:
+        raise ValueError(
+            "refusing to rewrite the base IRI: the source namespace also holds "
+            f"non-individual entities {sorted(local_name(n) for n in unexpected)}"
+        )
+
+    text = path.read_text(encoding="utf-8")
+    path.write_text(text.replace(SOURCE_IRI, SNAPSHOT_IRI), encoding="utf-8")
+
+def snapshot_counts(path):
+    """Count serialized assertions; owlready2 also materializes inverse properties."""
+    graph = Graph()
+    graph.parse(path)
+
+    individuals = set(graph.subjects(RDF.type, OWL.NamedIndividual))
+    scenario_inds = {i for i in individuals if str(i).startswith(SCENARIO_NS)}
+    inherited_inds = individuals - scenario_inds
+
+    assertions = [
+        (s, p, o)
+        for s, p, o in graph
+        if s in scenario_inds and not (p == RDF.type and o == OWL.NamedIndividual)
+    ]
+
+    event_inds = {
+        s for s, p, o in assertions
+        if p == RDF.type and is_event_class(local_name(o))
+    }
+
+    counts = {
+        "named_individuals": len(scenario_inds),
+        "abox_assertions": len(assertions),
+        "type_assertions": 0,
+        "object_assertions": 0,
+        "data_assertions": 0,
+        "event_instances": len(event_inds),
+        "event_assertions": 0,
+        "inherited_individuals": len(inherited_inds),
+    }
+
+    asserted_types = set()
+    for s, p, o in assertions:
+        if p == RDF.type:
+            counts["type_assertions"] += 1
+            asserted_types.add(local_name(o).lower())
+        elif isinstance(o, Literal):
+            counts["data_assertions"] += 1
+        else:
+            counts["object_assertions"] += 1
+        if s in event_inds:
+            counts["event_assertions"] += 1
+
+    counts["state_assertions"] = counts["abox_assertions"] - counts["event_assertions"]
+    counts["has_goal"] = "goal" in asserted_types
+    counts["has_plan"] = "plan" in asserted_types
+    counts["has_collaboration"] = any("collaboration" in t for t in asserted_types)
+    return counts
 
 def main():
     cfg = cfg_nominal
@@ -60,69 +131,26 @@ def main():
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     rt.onto.save(file=str(OUTPUT_PATH), format="rdfxml")
+    rewrite_base_iri(OUTPUT_PATH)
     print(f"[OK] Snapshot saved to {OUTPUT_PATH}")
 
-    individuals = list(rt.onto.individuals())
-    n_individuals = len(individuals)
+    counts = snapshot_counts(OUTPUT_PATH)
 
-    n_type_assertions = 0
-    n_obj_assertions = 0
-    n_data_assertions = 0
+    print("\n=== SNAPSHOT COUNTS (scenario ABox) ===")
+    print(f"Named individuals: {counts['named_individuals']}")
+    print(f"ABox assertions: {counts['abox_assertions']}")
+    print(f"  - type assertions: {counts['type_assertions']}")
+    print(f"  - object property assertions: {counts['object_assertions']}")
+    print(f"  - data property assertions: {counts['data_assertions']}")
+    print(f"Event instances: {counts['event_instances']}")
+    print(f"Event-evidence assertions: {counts['event_assertions']}")
+    print(f"State assertions: {counts['state_assertions']}")
+    print(f"Has goal instance: {counts['has_goal']}")
+    print(f"Has plan instance: {counts['has_plan']}")
+    print(f"Has collaboration instance: {counts['has_collaboration']}")
 
-    event_inds = set()
-    has_goal = False
-    has_plan = False
-    has_collaboration = False
-
-    event_assertions = 0
-
-    for ind in individuals:
-        real_types = [cls for cls in ind.is_a if isinstance(cls, ThingClass)]
-        n_type_assertions += len(real_types)
-
-        is_event_ind = False
-        for cls in real_types:
-            lname = cls.name.lower()
-            if lname == "goal":
-                has_goal = True
-            if lname == "plan":
-                has_plan = True
-            if "collaboration" in lname:
-                has_collaboration = True
-            if is_event_class(cls):
-                is_event_ind = True
-
-        if is_event_ind:
-            event_inds.add(ind)
-            event_assertions += len(real_types)
-
-        for prop in ind.get_properties():
-            vals = iter_values(prop, ind)
-            for v in vals:
-                if isinstance(v, Thing):
-                    n_obj_assertions += 1
-                    if is_event_ind:
-                        event_assertions += 1
-                else:
-                    n_data_assertions += 1
-                    if is_event_ind:
-                        event_assertions += 1
-
-    n_abox_assertions = n_type_assertions + n_obj_assertions + n_data_assertions
-    state_assertions = n_abox_assertions - event_assertions
-
-    print("\n=== SNAPSHOT COUNTS ===")
-    print(f"Named individuals: {n_individuals}")
-    print(f"ABox assertions: {n_abox_assertions}")
-    print(f"  - type assertions: {n_type_assertions}")
-    print(f"  - object property assertions: {n_obj_assertions}")
-    print(f"  - data property assertions: {n_data_assertions}")
-    print(f"Event instances: {len(event_inds)}")
-    print(f"Event-evidence assertions: {event_assertions}")
-    print(f"State assertions: {state_assertions}")
-    print(f"Has goal instance: {has_goal}")
-    print(f"Has plan instance: {has_plan}")
-    print(f"Has collaboration instance: {has_collaboration}")
+    print("\n=== INHERITED FROM THE OPERATIONAL TBOX (not part of the counts above) ===")
+    print(f"Named individuals: {counts['inherited_individuals']}")
 
 if __name__ == "__main__":
     main()
