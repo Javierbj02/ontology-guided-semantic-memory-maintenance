@@ -1,0 +1,19 @@
+{
+  "T_op": {
+    "file": "Pruning/ontologies/T_op.owl",
+    "classes": 30,
+    "object_properties": 61,
+    "datatype_properties": 2
+  },
+  "MO": {
+    "file": "Pruning/ontologies/MO.owl",
+    "classes": 581,
+    "object_properties": 327,
+    "datatype_properties": 41
+  },
+  "reduction_percent": {
+    "classes": 94.84,
+    "object_properties": 81.35,
+    "datatype_properties": 95.12
+  }
+}

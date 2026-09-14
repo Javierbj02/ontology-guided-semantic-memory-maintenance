@@ -1,9 +1,13 @@
+import sys
 import time
 from pathlib import Path
 from owlready2 import *
 import types
 
 PRUNING_DIR = Path(__file__).resolve().parent
+
+# Benchmark one ontology per process: sync_reasoner() uses the entire global world.
+USAGE = "Usage: python results_ablation.py <ontology.owl> <output_file.txt>"
 
 def benchmark_ontology(ontology_path, output_file):
     start_total = time.time()
@@ -13,9 +17,6 @@ def benchmark_ontology(ontology_path, output_file):
     load_time = time.time() - start_total
 
     classes = list(onto.classes())
-    object_props = list(onto.object_properties())
-    data_props = list(onto.data_properties())
-    individuals = list(onto.individuals())
     axioms = len(list(onto.get_triples()))
 
     ontology_ns = types.SimpleNamespace()
@@ -62,16 +63,10 @@ def benchmark_ontology(ontology_path, output_file):
         f.write(f"Total execution time: {total_time:.4f} seconds\n\n")
         
         f.write("ONTOLOGY STATISTICS:\n")
-        f.write(f"Classes: {len(classes)}\n")
-        f.write(f"Object properties: {len(object_props)}\n")
-        f.write(f"Data properties: {len(data_props)}\n")
-        f.write(f"Existing individuals: {len(individuals)}\n")
-        f.write(f"Estimated axioms: {axioms}\n\n")
+        f.write(f"Estimated axioms: {axioms}\n")
+        f.write("Entity counts are reported by Semantic_memory_pipeline/results.py,\n")
+        f.write("which applies one counting criterion across the whole pipeline.\n\n")
         
-        f.write("CLASS EXAMPLES (first 5):\n")
-        for i, cls in enumerate(classes[:5]):
-            f.write(f"{i+1}. {cls.name}\n")
-        f.write("\n")
         
         f.write("INSTANCE CREATION BENCHMARK:\n")
         f.write(f"Instances created: {len(instances_to_create)}\n")
@@ -87,4 +82,8 @@ def benchmark_ontology(ontology_path, output_file):
         f.write("LOAD TIME:\n")
         f.write(f"{load_time:.4f} seconds\n")
         
-benchmark_ontology("T_op.owl", "T_op_benchmark.txt")
+if __name__ == "__main__":
+    if len(sys.argv) != 3:
+        print(USAGE)
+        sys.exit(1)
+    benchmark_ontology(sys.argv[1], sys.argv[2])
