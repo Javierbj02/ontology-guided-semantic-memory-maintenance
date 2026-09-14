@@ -1,0 +1,424 @@
+{
+  "object_loss": {
+    "deployed": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 1": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 2 (deployed)": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 3": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 5": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = no bound": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_loc off": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "Action_TakeMedicine_Room101",
+        "-"
+      ]
+    },
+    "C_mech off": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "Action_HandleMedicine"
+      ]
+    },
+    "C_link off": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_part anchor swapped": {
+      "score": "4/6",
+      "passes": [
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_part resource filter off": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    }
+  },
+  "task_failure": {
+    "deployed": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 1": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 2 (deployed)": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "window = 3": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "Action_TakeMedicine",
+        "-"
+      ]
+    },
+    "window = 5": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "Action_TakeMedicine",
+        "-"
+      ]
+    },
+    "window = no bound": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "Action_TakeMedicine",
+        "-"
+      ]
+    },
+    "C_loc off": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_mech off": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "Action_HandleMedicine"
+      ]
+    },
+    "C_link off": {
+      "score": "6/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_part anchor swapped": {
+      "score": "4/6",
+      "passes": [
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "C_part resource filter off": {
+      "score": "5/6",
+      "passes": [
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes"
+      ],
+      "selected": [
+        "Action_TakeMedicine",
+        "Action_TakeMedicine",
+        "-",
+        "Action_TakeClipboard",
+        "-",
+        "-"
+      ]
+    }
+  }
+}

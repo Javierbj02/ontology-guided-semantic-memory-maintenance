@@ -1,0 +1,85 @@
+{
+  "variant": "none",
+  "families": {
+    "object_loss": {
+      "C_link on": {
+        "score": "4/6",
+        "passes": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "selected": [
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      },
+      "C_link off": {
+        "score": "6/6",
+        "passes": [
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "selected": [
+          "Action_TakeMedicine",
+          "Action_TakeMedicine",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      }
+    },
+    "task_failure": {
+      "C_link on": {
+        "score": "4/6",
+        "passes": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "selected": [
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      },
+      "C_link off": {
+        "score": "6/6",
+        "passes": [
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "selected": [
+          "Action_TakeMedicine",
+          "Action_TakeMedicine",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      }
+    }
+  }
+}

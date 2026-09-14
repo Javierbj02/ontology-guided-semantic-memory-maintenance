@@ -1,0 +1,6 @@
+probe,scenario,description,expected,observed,selected_event,agrees
+B1,B1_compensated_support,Licensed support occurs and is then undone before the observation,unexplained,explained,Action_ReturnMedicine,no
+B2,B2_container_anchor_only,"Only stored event touches the container, not the affected object",unexplained,unexplained,-,yes
+B3,B3_two_equal_supports,Two stored events satisfy every check equally well,explained,explained,Action_TakeMedicineSecond,yes
+B4a,B4_window_distance_2,Valid support two steps before the observation,explained,explained,Action_TakeMedicine,yes
+B4b,B4_window_distance_3,Same support three steps before the observation,explained,unexplained,-,no
