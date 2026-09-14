@@ -1,0 +1,1068 @@
+{
+ "n_candidates": 1965,
+ "families": {
+  "object_loss": {
+   "n_candidates": 987,
+   "conjuncts_declared": {
+    "temporal": {
+     "declared": true,
+     "n": 987,
+     "satisfied_pct": 100.0,
+     "rejections": 0
+    },
+    "spatial": {
+     "declared": true,
+     "n": 987,
+     "satisfied_pct": 82.0,
+     "rejections": 178
+    },
+    "participant": {
+     "declared": true,
+     "n": 987,
+     "satisfied_pct": 73.7,
+     "rejections": 260
+    }
+   },
+   "by_backend_condition": {
+    "command-a-03-2025|PC1": {
+     "n": 165,
+     "temporal": 100.0,
+     "spatial": 81.2,
+     "participant": 33.3,
+     "adequate": 29.7,
+     "distractor": 23.1
+    },
+    "command-a-03-2025|PC2": {
+     "n": 156,
+     "temporal": 100.0,
+     "spatial": 69.2,
+     "participant": 51.3,
+     "adequate": 41.7,
+     "distractor": 29.5
+    },
+    "command-a-03-2025|PC3": {
+     "n": 126,
+     "temporal": 100.0,
+     "spatial": 79.4,
+     "participant": 54.0,
+     "adequate": 47.6,
+     "distractor": 5.4
+    },
+    "gemma4:31b-cloud|PC1": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": 85.0,
+     "participant": 100.0,
+     "adequate": 85.0,
+     "distractor": 18.3
+    },
+    "gemma4:31b-cloud|PC2": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": 78.3,
+     "participant": 100.0,
+     "adequate": 78.3,
+     "distractor": 32.5
+    },
+    "gemma4:31b-cloud|PC3": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": 96.1,
+     "participant": 91.1,
+     "adequate": 87.2,
+     "distractor": 5.8
+    }
+   },
+   "paired_tests": [
+    {
+     "label": "conjunct: temporal",
+     "n_units": 12,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 0.0,
+      "sd": 0.0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 12,
+      "d_z": null
+     },
+     "PC2-PC1": {
+      "mean_pp": 0.0,
+      "sd": 0.0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 12,
+      "d_z": null
+     }
+    },
+    {
+     "label": "conjunct: spatial",
+     "n_units": 12,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 66.7,
+       "PC2": 66.7,
+       "PC3": 66.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 66.7,
+       "PC3": 76.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 63.3,
+       "PC2": 40.0,
+       "PC3": 66.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 63.3,
+       "PC2": 45.8,
+       "PC3": 73.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 66.7,
+       "PC2": 66.7,
+       "PC3": 86.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 80.0,
+       "PC2": 70.0,
+       "PC3": 90.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 70.0,
+       "PC2": 66.7,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 93.3,
+       "PC2": 66.7,
+       "PC3": 100.0
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 4.7,
+      "sd": 12.9,
+      "improved": 6,
+      "worsened": 1,
+      "unchanged": 5,
+      "d_z": 0.37,
+      "t": 1.27,
+      "p": 0.2312,
+      "wilcoxon_p": 0.2188
+     },
+     "PC2-PC1": {
+      "mean_pp": -9.5,
+      "sd": 12.4,
+      "improved": 0,
+      "worsened": 6,
+      "unchanged": 6,
+      "d_z": -0.77,
+      "t": -2.65,
+      "p": 0.0225,
+      "wilcoxon_p": 0.0312
+     }
+    },
+    {
+     "label": "conjunct: participant",
+     "n_units": 12,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG1_base_loss_clean",
+       "PC1": 70.4,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 0.0,
+       "PC2": 38.1,
+       "PC3": 0.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG3_old_decoy",
+       "PC1": 9.5,
+       "PC2": 55.6,
+       "PC3": 66.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 66.7,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 26.7,
+       "PC2": 0.0,
+       "PC3": 9.5
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 20.0,
+       "PC2": 12.5,
+       "PC3": 20.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 86.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 90.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 73.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 96.7
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 4.1,
+      "sd": 24.0,
+      "improved": 3,
+      "worsened": 5,
+      "unchanged": 4,
+      "d_z": 0.17,
+      "t": 0.6,
+      "p": 0.5628,
+      "wilcoxon_p": 0.7422
+     },
+     "PC2-PC1": {
+      "mean_pp": 9.4,
+      "sd": 21.9,
+      "improved": 4,
+      "worsened": 2,
+      "unchanged": 6,
+      "d_z": 0.43,
+      "t": 1.49,
+      "p": 0.1643,
+      "wilcoxon_p": 0.1562
+     }
+    },
+    {
+     "label": "distractor-location rate (lower is better)",
+     "n_units": 8,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 33.3,
+       "PC2": 33.3,
+       "PC3": 33.3
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 0.0,
+       "PC2": 20.0,
+       "PC3": 0.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 26.7,
+       "PC2": 33.3,
+       "PC3": 4.8
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 33.3,
+       "PC2": 33.3,
+       "PC3": 0.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 33.3,
+       "PC2": 33.3,
+       "PC3": 13.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 20.0,
+       "PC2": 30.0,
+       "PC3": 10.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 16.7,
+       "PC2": 33.3,
+       "PC3": 0.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 3.3,
+       "PC2": 33.3,
+       "PC3": 0.0
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": -13.2,
+      "sd": 11.9,
+      "improved": 0,
+      "worsened": 6,
+      "unchanged": 2,
+      "d_z": -1.1,
+      "t": -3.12,
+      "p": 0.0168,
+      "wilcoxon_p": 0.0312
+     },
+     "PC2-PC1": {
+      "mean_pp": 10.4,
+      "sd": 11.0,
+      "improved": 5,
+      "worsened": 0,
+      "unchanged": 3,
+      "d_z": 0.94,
+      "t": 2.67,
+      "p": 0.0321,
+      "wilcoxon_p": 0.0625
+     }
+    },
+    {
+     "label": "adequacy (the conjunction)",
+     "n_units": 12,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG1_base_loss_clean",
+       "PC1": 70.4,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 0.0,
+       "PC2": 23.8,
+       "PC3": 0.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG3_old_decoy",
+       "PC1": 9.5,
+       "PC2": 55.6,
+       "PC3": 66.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 66.7,
+       "PC2": 66.7,
+       "PC3": 76.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 16.7,
+       "PC2": 0.0,
+       "PC3": 4.8
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 10.0,
+       "PC2": 4.2,
+       "PC3": 20.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG1_base_loss_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 86.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG2_wrong_location_decoy",
+       "PC1": 66.7,
+       "PC2": 66.7,
+       "PC3": 76.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG4_nurse_separated_clean",
+       "PC1": 80.0,
+       "PC2": 70.0,
+       "PC3": 90.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG5_nurse_separated_wrong_location_decoy",
+       "PC1": 70.0,
+       "PC2": 66.7,
+       "PC3": 73.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "CG6_nurse_separated_old_decoy",
+       "PC1": 93.3,
+       "PC2": 66.7,
+       "PC3": 96.7
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 9.0,
+      "sd": 18.9,
+      "improved": 8,
+      "worsened": 2,
+      "unchanged": 2,
+      "d_z": 0.48,
+      "t": 1.66,
+      "p": 0.1258,
+      "wilcoxon_p": 0.2129
+     },
+     "PC2-PC1": {
+      "mean_pp": 3.1,
+      "sd": 20.4,
+      "improved": 3,
+      "worsened": 5,
+      "unchanged": 4,
+      "d_z": 0.15,
+      "t": 0.52,
+      "p": 0.6115,
+      "wilcoxon_p": 0.8438
+     }
+    }
+   ],
+   "cases_with_distractor": [
+    "CG2_wrong_location_decoy",
+    "CG4_nurse_separated_clean",
+    "CG5_nurse_separated_wrong_location_decoy",
+    "CG6_nurse_separated_old_decoy"
+   ]
+  },
+  "task_failure": {
+   "n_candidates": 978,
+   "conjuncts_declared": {
+    "temporal": {
+     "declared": true,
+     "n": 978,
+     "satisfied_pct": 100.0,
+     "rejections": 0
+    },
+    "spatial": {
+     "declared": false
+    },
+    "participant": {
+     "declared": true,
+     "n": 978,
+     "satisfied_pct": 50.3,
+     "rejections": 486
+    }
+   },
+   "by_backend_condition": {
+    "command-a-03-2025|PC1": {
+     "n": 144,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 6.9,
+     "adequate": 6.9,
+     "distractor": 21.8
+    },
+    "command-a-03-2025|PC2": {
+     "n": 114,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 1.8,
+     "adequate": 1.8,
+     "distractor": 45.6
+    },
+    "command-a-03-2025|PC3": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 36.1,
+     "adequate": 36.1,
+     "distractor": 45.6
+    },
+    "gemma4:31b-cloud|PC1": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 85.0,
+     "adequate": 85.0,
+     "distractor": 26.7
+    },
+    "gemma4:31b-cloud|PC2": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 80.0,
+     "adequate": 80.0,
+     "distractor": 27.8
+    },
+    "gemma4:31b-cloud|PC3": {
+     "n": 180,
+     "temporal": 100.0,
+     "spatial": null,
+     "participant": 65.6,
+     "adequate": 65.6,
+     "distractor": 0.0
+    }
+   },
+   "paired_tests": [
+    {
+     "label": "conjunct: temporal",
+     "n_units": 11,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG1_base_failure_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG1_base_failure_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG3_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 0.0,
+      "sd": 0.0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 11,
+      "d_z": null
+     },
+     "PC2-PC1": {
+      "mean_pp": 0.0,
+      "sd": 0.0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 11,
+      "d_z": null
+     }
+    },
+    {
+     "label": "conjunct: participant",
+     "n_units": 11,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG1_base_failure_clean",
+       "PC1": 0.0,
+       "PC2": 6.7,
+       "PC3": 10.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 96.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 33.3,
+       "PC2": 0.0,
+       "PC3": 16.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 0.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 50.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG1_base_failure_clean",
+       "PC1": 36.7,
+       "PC2": 36.7,
+       "PC3": 33.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG3_old_decoy",
+       "PC1": 93.3,
+       "PC2": 100.0,
+       "PC3": 96.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 83.3,
+       "PC2": 73.3,
+       "PC3": 33.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 76.7,
+       "PC3": 56.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 96.7,
+       "PC2": 93.3,
+       "PC3": 73.3
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 2.1,
+      "sd": 41.4,
+      "improved": 4,
+      "worsened": 5,
+      "unchanged": 2,
+      "d_z": 0.05,
+      "t": 0.17,
+      "p": 0.8684,
+      "wilcoxon_p": 1.0
+     },
+     "PC2-PC1": {
+      "mean_pp": -5.2,
+      "sd": 12.5,
+      "improved": 2,
+      "worsened": 4,
+      "unchanged": 5,
+      "d_z": -0.41,
+      "t": -1.37,
+      "p": 0.2018,
+      "wilcoxon_p": 0.3125
+     }
+    },
+    {
+     "label": "distractor-location rate (lower is better)",
+     "n_units": 6,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 0.0,
+       "PC2": 33.3,
+       "PC3": 46.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 33.3,
+       "PC2": 56.7,
+       "PC3": 66.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 33.3,
+       "PC2": 33.3,
+       "PC3": 23.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 10.0,
+       "PC2": 20.0,
+       "PC3": 0.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 36.7,
+       "PC2": 30.0,
+       "PC3": 0.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 33.3,
+       "PC2": 33.3,
+       "PC3": 0.0
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": -1.7,
+      "sd": 34.4,
+      "improved": 2,
+      "worsened": 4,
+      "unchanged": 0,
+      "d_z": -0.05,
+      "t": -0.12,
+      "p": 0.9102,
+      "wilcoxon_p": 0.9062
+     },
+     "PC2-PC1": {
+      "mean_pp": 10.0,
+      "sd": 15.5,
+      "improved": 3,
+      "worsened": 1,
+      "unchanged": 2,
+      "d_z": 0.65,
+      "t": 1.58,
+      "p": 0.1747,
+      "wilcoxon_p": 0.25
+     }
+    },
+    {
+     "label": "adequacy (the conjunction)",
+     "n_units": 11,
+     "units": [
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG1_base_failure_clean",
+       "PC1": 0.0,
+       "PC2": 6.7,
+       "PC3": 10.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 96.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 33.3,
+       "PC2": 0.0,
+       "PC3": 16.7
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 0.0
+      },
+      {
+       "backend": "command-a-03-2025",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 0.0,
+       "PC2": 0.0,
+       "PC3": 50.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG1_base_failure_clean",
+       "PC1": 36.7,
+       "PC2": 36.7,
+       "PC3": 33.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG2_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 100.0,
+       "PC3": 100.0
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG3_old_decoy",
+       "PC1": 93.3,
+       "PC2": 100.0,
+       "PC3": 96.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG4_nurse_separated_clean",
+       "PC1": 83.3,
+       "PC2": 73.3,
+       "PC3": 33.3
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG5_nurse_separated_wrong_resource_decoy",
+       "PC1": 100.0,
+       "PC2": 76.7,
+       "PC3": 56.7
+      },
+      {
+       "backend": "gemma4:31b-cloud",
+       "case": "WG6_nurse_separated_old_decoy",
+       "PC1": 96.7,
+       "PC2": 93.3,
+       "PC3": 73.3
+      }
+     ],
+     "PC3-PC1": {
+      "mean_pp": 2.1,
+      "sd": 41.4,
+      "improved": 4,
+      "worsened": 5,
+      "unchanged": 2,
+      "d_z": 0.05,
+      "t": 0.17,
+      "p": 0.8684,
+      "wilcoxon_p": 1.0
+     },
+     "PC2-PC1": {
+      "mean_pp": -5.2,
+      "sd": 12.5,
+      "improved": 2,
+      "worsened": 4,
+      "unchanged": 5,
+      "d_z": -0.41,
+      "t": -1.37,
+      "p": 0.2018,
+      "wilcoxon_p": 0.3125
+     }
+    }
+   ],
+   "cases_with_distractor": [
+    "WG4_nurse_separated_clean",
+    "WG5_nurse_separated_wrong_resource_decoy",
+    "WG6_nurse_separated_old_decoy"
+   ]
+  }
+ }
+}
