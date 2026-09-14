@@ -61,10 +61,29 @@ def main() -> int:
         help="Optional sleep between API calls to reduce rate-limit pressure",
     )
     parser.add_argument(
+        "--provider",
+        choices=["cohere", "ollama"],
+        default="cohere",
+        help="Generation backend (default: cohere)",
+    )
+    parser.add_argument(
+        "--model",
+        default=None,
+        help="Model identifier for the chosen provider. Defaults to the provider's own default.",
+    )
+    parser.add_argument(
         "--case-ids",
         nargs="*",
         default=None,
-        help="Optional explicit list of case_ids. If omitted, all active cases are used.",
+        help="Optional explicit list of case_ids. If omitted, all active cases "
+             "of the selected family are used.",
+    )
+    parser.add_argument(
+        "--family",
+        default="object_loss",
+        help="Discrepancy family to run (default: object_loss). The default is "
+             "not 'all' on purpose: it keeps this command meaning what it meant "
+             "before a second family existed.",
     )
 
     args = parser.parse_args()
@@ -73,11 +92,34 @@ def main() -> int:
     if args.case_ids:
         case_ids = list(args.case_ids)
     else:
-        case_ids = list_active_case_ids()
+        case_ids = list_active_case_ids(args.family)
+    if not case_ids:
+        print(f"No active cases for family '{args.family}'")
+        return 1
 
     conditions = list(args.conditions)
     output_root = resolve_project_path(args.output_dir)
     output_root.mkdir(parents=True, exist_ok=True)
+
+    if args.provider == "ollama":
+        from benchmark.ollama_client import (
+            OllamaCandidateGenerator,
+            OllamaGenerationConfig,
+        )
+
+        cfg_kwargs = {"model": args.model} if args.model else {}
+        generator = OllamaCandidateGenerator(config=OllamaGenerationConfig(**cfg_kwargs))
+    else:
+        from benchmark.cohere_client import (
+            CohereCandidateGenerator,
+            CohereGenerationConfig,
+        )
+
+        cfg_kwargs = {"model": args.model} if args.model else {}
+        generator = CohereCandidateGenerator(config=CohereGenerationConfig(**cfg_kwargs))
+
+    print(f"provider: {args.provider} | model: {generator.config.model} | "
+          f"temperature: {generator.config.temperature}")
 
     suite_summary_path = output_root / "suite_summary.jsonl"
     suite_errors_path = output_root / "suite_errors.jsonl"
@@ -87,6 +129,9 @@ def main() -> int:
         "case_ids": case_ids,
         "conditions": conditions,
         "runs_per_condition": args.runs,
+        "provider": args.provider,
+        "model": generator.config.model,
+        "temperature": generator.config.temperature,
         "sleep_s": args.sleep_s,
     }
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -120,6 +165,7 @@ def main() -> int:
                 condition=condition,
                 run_index=run_index,
                 output_dir=run_dir,
+                generator=generator,
             )
 
             summary_row = dict(artifacts.summary_row)
