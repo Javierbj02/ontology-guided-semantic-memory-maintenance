@@ -85,7 +85,18 @@ java -cp target/causal-bot-1.0-SNAPSHOT-jar-with-dependencies.jar \
 
 `Semantic_memory_pipeline/Pruning/ontologies/` holds the canonical `MO.owl` and `T_op.owl`. `Explanations/data/ontologies/` holds the copy loaded at runtime by the experiments.
 
-`MO.owl` is an input, not an output. Nothing in this repository writes it: the merge of DUL, SOMA and OCRA was performed once with an ontology editor, outside this pipeline, and every command below takes the result as given. The three source ontologies are in the same directory so that the merge can be inspected, but it is not the plain union of them: comparing triples without blank nodes, 233 are in `MO.owl` and not in the union and 208 the other way round, mostly `rdfs:isDefinedBy` annotations the merge adds and `rdfs:label` triples it drops. Everything downstream of `MO.owl` is reproducible with the commands given here.
+`MO.owl` is an input, not an output. Nothing in this repository writes it: SOMA and OCRA were merged once with an ontology editor, outside this pipeline, and every command below takes the result as given. SOMA imports DUL 3.34 (`http://www.ease-crc.org/ont/DUL.owl`), and that is the version of DUL the merge contains; `ontologies/DUL-3.34.owl` is a copy of it. The logical axioms of `MO.owl` are exactly those of SOMA, DUL 3.34 and OCRA: the merge changed only annotations (it adds `rdfs:isDefinedBy` triples and drops some `rdfs:label` triples). `tools/MergeCheck.java` checks this and also extracts the BOT module of the union of the three sources with the same signature, which is `T_op.owl` axiom for axiom:
+
+```bash
+cd "$REPO_ROOT/Semantic_memory_pipeline/Pruning"
+javac -cp target/causal-bot-1.0-SNAPSHOT-jar-with-dependencies.jar tools/MergeCheck.java
+java -cp "target/causal-bot-1.0-SNAPSHOT-jar-with-dependencies.jar;tools" \
+  MergeCheck . ontologies/DUL-3.34.owl "DUL 3.34" ontologies/DUL-3.34.owl
+```
+
+The classpath separator above is the Windows one; on Linux or macOS, use `:` instead of `;`. Expected result: 2370 logical axioms in `MO.owl` and 2370 in the union, with no axiom in one and not in the other; the same 30-symbol signature; and a BOT module of the union with the 317 logical axioms of `T_op.owl`, again with no difference. `ontologies/DUL.owl` is DUL 4.2, not the version SOMA imports. Passing it as the second argument gives 2373 logical axioms in the union and a module of 320, with 5 and 8 differences that all come from the DUL version and not from the merge.
+
+Everything downstream of `MO.owl` is reproducible with the commands given here.
 
 ### 2. Structural and runtime comparison
 
